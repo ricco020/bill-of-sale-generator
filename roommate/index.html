@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roommate Agreement Template with Rent Split by Room Size (free, printable)</title>
+<meta name="description" content="Free roommate agreement for two roommates: shared address, rent share, how bills are split and house rules, with a fair rent split calculator by bedroom size. Print it and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/roommate/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>Two roommates, one rent: <em>split it fairly</em>, then sign it.</h1>
+<p>Equal halves feel fair until one of you has the bedroom twice the size. Start with the calculator: it splits the rent by bedroom size, with the shared space (kitchen, living room, bathroom) split equally. Then fill in the agreement: the rent share, how bills are split and your house rules. Print two copies, both sign, each keeps one.</p>
+
+<section class="card">
+<strong>Rent split by room size</strong>
+<div class="grid" style="margin-top:8px">
+<label>Total monthly rent<input id="loyer" type="number" min="0" step="any" value="2000"></label>
+<label>Currency sign<input id="dev" value="$" maxlength="4"></label>
+<label>Bedroom 1 size (sq ft or m²)<input id="ch1" type="number" min="0" step="any" value="180"></label>
+<label>Bedroom 2 size<input id="ch2" type="number" min="0" step="any" value="120"></label>
+<label>Shared space size<input id="com" type="number" min="0" step="any" value="500"></label>
+</div>
+<p id="split"></p>
+<button id="use">Use roommate 2 share in the agreement</button>
+</section>
+
+<section class="card">
+<div class="grid">
+<label>Roommate 1 name<input id="nomA" placeholder="Alex Kim"></label>
+<label>Roommate 2 name<input id="nomB" placeholder="Sam Patel"></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Chicago, Illinois"></label>
+<label>Address of the shared home<input id="objet" placeholder="1420 W Belmont Ave, Apt 3"></label>
+<label>Share of rent paid by roommate 2<input id="prix" placeholder="$925"></label>
+</div>
+<label style="margin-top:10px">How bills are split<textarea id="charges" placeholder="electricity, gas and internet split 50/50, paid to roommate 1 by the 5th of each month"></textarea></label>
+<label style="margin-top:10px">House rules (optional: cleaning, guests, quiet hours)<textarea id="regles" placeholder="kitchen cleaned the same evening, overnight guests at most 2 nights a week, quiet after 11 pm on weeknights"></textarea></label>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>The formula</h2>
+<p>Each roommate pays rent x (own bedroom + half of the shared space) / (bedroom 1 + bedroom 2 + shared space). With 2,000 rent, bedrooms of 180 and 120 and 500 of shared space, roommate 1 pays 2,000 x 430 / 800 = 1,075 and roommate 2 pays 925. A private bathroom or a balcony can be added to the bedroom size of the person who has it.</p>
+<h2>This is not your lease</h2>
+<p>The landlord's lease still decides who owes the landlord what. If both names are on the lease, the landlord can usually ask either of you for the full rent. The roommate agreement only settles things between the two of you, and it says so in its Lease clause.</p>
+
+<div class="app">
+<strong>Moving in this weekend?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Droommate-agreement">Contract Maker 2027: Agreement</a> has this same Roommate Agreement with the same clauses, plus bill of sale, personal loan, service agreement, freelance contract, NDA, babysitting or pet sitting and equipment rental templates. Both of you sign with a finger on the screen and the PDF is shared by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs. Also free here: <a href="../">bill of sale generator</a>, <a href="../loan/">personal loan agreement</a>.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>d+Number(n).toLocaleString("en-US",{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+let share2="";
+function split(){const R=+$("loyer").value,a=+$("ch1").value,b=+$("ch2").value,c=+$("com").value,d=$("dev").value.trim(),T=a+b+c;
+ if(!(R>0&&T>0)){$("split").textContent="Enter the rent and the sizes.";share2="";return}
+ const p1=Math.round(R*(a+c/2)/T*100)/100,p2=Math.round((R-p1)*100)/100;share2=money(p2,d);
+ $("split").innerHTML=`Roommate 1 pays <strong>${money(p1,d)}</strong> (${(p1/R*100).toFixed(1)} %), roommate 2 pays <strong>${money(p2,d)}</strong> (${(100-+(p1/R*100).toFixed(1)).toFixed(1)} %). Equal halves would be ${money(R/2,d)} each.`}
+function vals(){const v={};["nomA","nomB","lieu","objet","prix","charges","regles"].forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+({nomA:"roommate 1",nomB:"roommate 2",objet:"address",prix:"rent share",charges:"bills",dateSignature:"date"}[k]||k)+']</span>')}
+const C=[["Home","{nomA} and {nomB} share the home located at {objet}."],
+["Rent","{nomB} pays a share of the rent of {prix} each month."],
+["Bills","Bills are split as follows: {charges}."],
+["House rules","The roommates agree to these house rules: {regles}.","regles"],
+["Lease","This agreement is between the roommates only and does not replace the lease signed with the landlord."],
+["Entire agreement","This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."],
+["Signatures","Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function render(){split();const V=vals();let h='<h3>Roommate Agreement</h3><p class="between">Between '+fill("{nomA}",V)+" (Roommate 1) and "+fill("{nomB}",V)+" (Roommate 2)</p>";
+ C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>Roommate 1: '+esc(V.nomA)+'</div><div>Roommate 2: '+esc(V.nomB)+'</div></div><p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+ $("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("use").onclick=()=>{if(share2){$("prix").value=share2;render()}};
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(["nomA","nomB","objet","prix","charges"].some(k=>!$(k).value.trim())){$("msg").textContent="Fill the required fields first.";return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+</script>
+</body>
+</html>
