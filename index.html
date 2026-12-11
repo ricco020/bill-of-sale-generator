@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simple Bill of Sale Generator (free, printable, no sign-up)</title>
+<meta name="description" content="Free bill of sale generator for a car, motorcycle, bike, phone, furniture or any personal item. Fill in seller, buyer, item and price, get a plain-English bill of sale to print and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>A <em>bill of sale</em> in two minutes, ready to print and sign</h1>
+<p>Selling a used car, a motorbike, a bike, a phone or a sofa to a private buyer? A short bill of sale records who sold what to whom, for how much and on which date, and that the buyer saw the item before paying. Fill in the fields below: the document updates as you type. Print it twice, both of you sign, each keeps a copy.</p>
+
+<section class="card">
+<div class="grid">
+<label>Seller name<input id="nomA" value="" placeholder="Jane Doe"></label>
+<label>Seller address (optional)<input id="adresseA" placeholder="12 Oak Street, Austin TX"></label>
+<label>Buyer name<input id="nomB" placeholder="John Smith"></label>
+<label>Buyer address (optional)<input id="adresseB" placeholder=""></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Austin, Texas"></label>
+<label>Sale price<input id="prix" placeholder="$4,500"></label>
+</div>
+<label style="margin-top:10px">Item sold (description, serial number)<textarea id="objet" placeholder="2014 Honda Civic LX, silver, VIN 2HGFB2F59EH000000, odometer 98,400 miles, with 2 keys"></textarea></label>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>What to write in the item description</h2>
+<p><strong>Car, truck, motorcycle:</strong> year, make, model, color, VIN (17 characters, on the dashboard and the title), odometer reading and number of keys. <strong>Bike:</strong> brand, model, frame serial number (under the bottom bracket). <strong>Phone, laptop, camera:</strong> model and IMEI or serial number. <strong>Furniture, tools:</strong> what it is and any known defect. The more precise the description, the less room for a dispute later.</p>
+<h2>"As seen" and "free of any debt"</h2>
+<p>The Condition clause says the buyer inspected the item and takes it in its current condition. The Ownership clause has the seller confirm the item is theirs and that no loan or lien is attached to it. For a vehicle, check that the name on the title matches the seller, and remember that many states and countries ask for their own transfer form or a signed title on top of a bill of sale: this template does not replace it.</p>
+<h2>Paid in full, on the day</h2>
+<p>This template is written for a sale paid in full on the date of the agreement. If the buyer pays in installments, that is a loan between you, and a separate personal loan agreement with a repayment date is clearer.</p>
+
+<div class="app">
+<strong>Doing it on your phone at the handover?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dbill-of-sale">Contract Maker 2027: Agreement</a> has this same Bill of Sale with the same clauses, plus 7 other templates (service agreement, freelance contract, NDA, personal loan, roommate agreement, babysitting or pet sitting, equipment rental). Both parties sign with a finger on the screen and you share the PDF by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const F=["nomA","adresseA","nomB","adresseB","dateSignature","lieu","prix","objet"];
+const REQ=["nomA","nomB","dateSignature","prix","objet"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+function fmtDate(v){if(!v)return"";const d=new Date(v+"T12:00:00");return d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"})}
+function vals(){const v={};F.forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fmtDate(v.dateSignature);v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+k.replace("nomA","seller").replace("nomB","buyer").replace("objet","item").replace("prix","price").replace("dateSignature","date")+']</span>')}
+const C=[["Sale","{nomA} sells to {nomB} the following item: {objet}."],
+["Price","The price is {prix}, paid in full on the date of this agreement."],
+["Condition","The item is sold as seen, in its current condition, which {nomB} has inspected."],
+["Ownership","{nomA} confirms owning the item and that it is free of any debt or claim."],
+["Entire agreement","This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."],
+["Signatures","Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function party(n,a,role){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+let V;
+function render(){V=vals();let h='<h3>Bill of Sale</h3><p class="between">Between '+party("nomA","adresseA","Seller")+" and "+party("nomB","adresseB","Buyer")+"</p>";
+C.forEach(c=>{h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+h+='<div class="sig"><div>Seller: '+(V.nomA?esc(V.nomA):"")+'</div><div>Buyer: '+(V.nomB?esc(V.nomB):"")+'</div></div>';
+h+='<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+$("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{const miss=REQ.filter(k=>!$(k).value.trim());if(miss.length){$("msg").textContent="Fill the required fields first.";return}
+navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+</script>
+</body>
+</html>
