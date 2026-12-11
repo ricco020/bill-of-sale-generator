@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simple One-Way NDA Template (free, printable, fill in online)</title>
+<meta name="description" content="Free one-page non-disclosure agreement: disclosing party, receiving party, purpose and how many years it lasts. The text updates as you type and shows the exact date confidentiality ends. Print and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/nda/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>About to show your idea to someone? <em>Get a simple NDA signed first.</em></h1>
+<p>Pitching a product to a manufacturer, sharing a client list with a contractor, showing a business plan to a possible partner: a short non-disclosure agreement makes the rule explicit before anything changes hands. Fill in the fields below. The agreement updates as you type and tells you the exact day the confidentiality obligation ends. Print two copies, both sign, each keeps one.</p>
+
+<section class="card">
+<div class="grid">
+<label>Disclosing party (shares the information)<input id="nomA" placeholder="Brightline Studio LLC"></label>
+<label>Disclosing party address (optional)<input id="adresseA"></label>
+<label>Receiving party (gets the information)<input id="nomB" placeholder="Sam Patel"></label>
+<label>Receiving party address (optional)<input id="adresseB"></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Austin, Texas"></label>
+<label>Duration of confidentiality (years)<input id="duree" type="number" min="1" max="99" step="1" value="2"></label>
+</div>
+<label style="margin-top:10px">Purpose of sharing the information<textarea id="objet" placeholder="evaluating a possible manufacturing partnership for the Brightline desk lamp"></textarea></label>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+<p id="endtxt"><strong>Confidentiality ends:</strong> enter a date and a duration.</p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>One-way, not mutual</h2>
+<p>This is a one-way NDA: only the disclosing party shares secrets, only the receiving party promises to keep them. That fits most early conversations (a pitch, a freelancer who sees your files, a buyer looking at your numbers). If both sides will share confidential information, each needs the same promise from the other: sign it twice with the roles swapped, or use a mutual NDA.</p>
+<h2>Write the purpose narrowly</h2>
+<p>The Confidentiality clause lets the receiving party use the information only for the purpose you write. "Business discussions" protects almost nothing, because almost any use is a business discussion. "Evaluating a manufacturing partnership for the desk lamp shown on 12 January" is a real limit.</p>
+<h2>How long should it last?</h2>
+<p>One to three years is common for business talks, because most information goes stale. The Duration clause counts from the date of the agreement, and the box above gives the exact end date (an agreement dated 29 February ends on 28 February in a year without a 29th). True trade secrets, like a recipe or source code, are often protected with no end date, which this simple template does not do.</p>
+<h2>What it does not cover</h2>
+<p>The Exclusions clause leaves out information that is already public or that the receiving party knew before. That is standard and fair: an NDA cannot make public facts secret. Keep a dated record of what you shared (an email with attachments is enough), so you can show later what was covered.</p>
+
+<div class="app">
+<strong>Signing in person?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dnda-template">Contract Maker 2027: Agreement</a> has this same Non-Disclosure Agreement with the same clauses, plus a bill of sale, service agreement, freelance contract, personal loan, roommate, babysitting or pet sitting and equipment rental templates. Both of you sign with a finger on the screen and the PDF is shared by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs. Also free on this site: a <a href="../">bill of sale generator</a>, a <a href="../loan/">family loan agreement with repayment check</a> and a <a href="../roommate/">roommate agreement with rent split</a>.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const fdU=d=>d.toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"});
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+function plusYears(v,n){const s=parseU(v),y=s.getUTCFullYear()+n,m=s.getUTCMonth(),last=new Date(Date.UTC(y,m+1,0)).getUTCDate();return new Date(Date.UTC(y,m,Math.min(s.getUTCDate(),last)))}
+const C=[["Purpose", "{nomA} will share confidential information with {nomB} for the following purpose: {objet}."], ["Confidentiality", "{nomB} agrees not to disclose this information to anyone and to use it only for the purpose above."], ["Exclusions", "This does not cover information that is already public, or that {nomB} knew before receiving it."], ["Duration", "These obligations last {duree} years from the date of this agreement."], ["Return of information", "On request, {nomB} returns or deletes all confidential information received."], ["Entire agreement", "This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."], ["Signatures", "Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim().replace(/\.$/,""));
+ const n=parseInt($("duree").value,10);v.duree=n>0?String(n):"";v.dateSignature=$("dateSignature").value?fdU(parseU($("dateSignature").value)):"";v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+({nomA:"disclosing party",nomB:"receiving party",objet:"purpose",duree:"years",dateSignature:"date"}[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h='<h3>Non-Disclosure Agreement</h3><p class="between">Between '+party("nomA","adresseA","Disclosing party",V)+" and "+party("nomB","adresseB","Receiving party",V)+"</p>";
+ C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>Disclosing party: '+esc(V.nomA)+'</div><div>Receiving party: '+esc(V.nomB)+'</div></div><p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+ $("out").innerHTML=h;
+ const d=$("dateSignature").value,n=parseInt($("duree").value,10);
+ $("endtxt").innerHTML=d&&n>0?"<strong>Confidentiality ends:</strong> "+fdU(plusYears(d,n))+" ("+n+" year"+(n>1?"s":"")+" after "+fdU(parseU(d))+").":"<strong>Confidentiality ends:</strong> enter a date and a duration."}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(parseInt($("duree").value,10)>0)){$("msg").textContent="Fill the required fields first.";return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+if(typeof module!=="undefined")module.exports={plusYears,fdU,parseU};
+</script>
+</body>
+</html>
