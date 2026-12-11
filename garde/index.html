@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pet Sitting and Babysitting Agreement Template (free, printable)</title>
+<meta name="description" content="Free one-page pet sitting or babysitting agreement: who is cared for, days and hours, rate, emergency contact, 24-hour cancellation. Estimates the total for the booking. Print and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/garde/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>Leaving your kids or your pet with a sitter? <em>Agree on it in writing.</em></h1>
+<p>A sitter booked through a neighbor or a friend usually works on a text message. That holds until the day plans change or something goes wrong. This one-page agreement fixes who is cared for, the days and hours, the rate, who to call in an emergency and how much notice a cancellation needs. Fill in the fields: the agreement updates as you type and the estimate box multiplies the rate for the booking. Print two copies, both sign, each keeps one.</p>
+
+<section class="card">
+<div class="grid">
+<label>Client (parent or pet owner)<input id="nomA" placeholder="Jordan Reyes"></label>
+<label>Client address (optional)<input id="adresseA"></label>
+<label>Sitter name<input id="nomB" placeholder="Ava Nguyen"></label>
+<label>Sitter address (optional)<input id="adresseB"></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Denver, Colorado"></label>
+<label>Who or what is cared for<input id="objet" placeholder="our dog Biscuit and cat Miso"></label>
+<label>Emergency contact<input id="urgence" placeholder="Dr. Kim, Main Street Vet, 555-0142"></label>
+<label>Rate (number)<input id="rate" type="number" min="0" step="any" placeholder="25"></label>
+<label>Currency sign<input id="dev" value="$" maxlength="4"></label>
+<label>Rate is charged<select id="unit"><option value="hour">per hour</option><option value="visit" selected>per visit</option><option value="day">per day</option><option value="night">per night</option></select></label>
+<label>How many (hours, visits, days or nights)<input id="qty" type="number" min="0" step="any" placeholder="10"></label>
+</div>
+<label style="margin-top:10px">Days and hours<textarea id="horaires" placeholder="December 23 to 27, two visits a day at 8 am and 6 pm"></textarea></label>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+<p id="esttxt"><strong>Estimate:</strong> enter a rate and a quantity.</p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Write the rate with its unit</h2>
+<p>"25" is not a rate. The Rate clause prints the rate exactly as the estimate box shows it, for example "$25 per visit", so nobody argues later whether that meant per visit or per day. The estimate is only a helper for you: it is not printed in the agreement, because bookings often grow or shrink by a day.</p>
+<h2>The emergency contact</h2>
+<p>The Emergencies clause says the sitter calls this contact first. For a pet, the vet is often the right first call, with the clinic name and number. For children, a parent's mobile or a nearby relative. Put the full phone number in the field.</p>
+<h2>Cancellation</h2>
+<p>The Cancellation clause gives either side 24 hours of notice. It protects the sitter who turned down other work for your dates, and you if the sitter cancels at the last minute.</p>
+
+<div class="app">
+<strong>Signing at the door?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpet-sitting-agreement">Contract Maker 2027: Agreement</a> has this same Babysitting and Pet Sitting Agreement with the same clauses, plus a freelance contract, service agreement, NDA, bill of sale, personal loan, roommate and equipment rental templates. Both of you sign with a finger on the screen and the PDF is shared by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs. Also free on this site: a <a href="../freelance/">freelance contract</a>, a <a href="../nda/">simple NDA</a>, a <a href="../">bill of sale generator</a>, a <a href="../loan/">family loan agreement</a> and a <a href="../roommate/">roommate agreement</a>.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>d+Number(n).toLocaleString("en-US",{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+const UNIT={hour:["per hour","hour","hours"],visit:["per visit","visit","visits"],day:["per day","day","days"],night:["per night","night","nights"]};
+const C=[["Care", "{nomB} agrees to care for {objet} on the following days and hours: {horaires}."], ["Rate", "{nomA} pays {nomB} at the rate of {prix}."], ["Emergencies", "In an emergency, {nomB} contacts {urgence} first."], ["Cancellation", "Either party may cancel a booking by telling the other party at least 24 hours in advance."], ["Entire agreement", "This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."], ["Signatures", "Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet","horaires","urgence"].forEach(k=>v[k]=$(k).value.trim());v.horaires=v.horaires.replace(/\.$/,"");v.urgence=v.urgence.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("rate").value>0?money($("rate").value,d)+" "+UNIT[$("unit").value][0]:"";v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+({nomA:"client",nomB:"sitter",objet:"who is cared for",horaires:"days and hours",prix:"rate",urgence:"emergency contact",dateSignature:"date"}[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h='<h3>Babysitting and Pet Sitting Agreement</h3><p class="between">Between '+party("nomA","adresseA","Client",V)+" and "+party("nomB","adresseB","Sitter",V)+"</p>";
+ C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>Client: '+esc(V.nomA)+'</div><div>Sitter: '+esc(V.nomB)+'</div></div><p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+ $("out").innerHTML=h;
+ const r=+$("rate").value,q=+$("qty").value,u=UNIT[$("unit").value],d=$("dev").value.trim();
+ $("esttxt").innerHTML=r>0&&q>0?"<strong>Estimate:</strong> "+q+" "+(q===1?u[1]:u[2])+" x "+money(r,d)+" = "+money(Math.round(r*q*100)/100,d)+" (helper only, not printed in the agreement).":"<strong>Estimate:</strong> enter a rate and a quantity."}
+document.addEventListener("input",render);document.addEventListener("change",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!$("horaires").value.trim()||!(+$("rate").value>0)||!$("urgence").value.trim()){$("msg").textContent="Fill the required fields first.";return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+</script>
+</body>
+</html>
