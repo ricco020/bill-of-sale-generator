@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Simple Freelance Contract Template with Deposit (free, printable)</title>
+<meta name="description" content="Free one-page freelance contract: client, freelancer, deliverables, fee, optional deposit and revision rounds, delivery date. Shows the deposit share and the balance left to pay. Print and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/freelance/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>Starting a freelance job? <em>Put the scope and the fee on one page.</em></h1>
+<p>Most freelance disputes come from three unwritten things: what exactly is delivered, how many rounds of changes are included, and when the work becomes the client's. This one-page contract writes them down. Fill in the fields: the contract updates as you type and the payment box shows the deposit share and the balance left to pay. Print two copies, both sign, each keeps one.</p>
+
+<section class="card">
+<div class="grid">
+<label>Client name<input id="nomA" placeholder="Harbor Coffee Co."></label>
+<label>Client address (optional)<input id="adresseA"></label>
+<label>Freelancer name<input id="nomB" placeholder="Lena Fischer"></label>
+<label>Freelancer address (optional)<input id="adresseB"></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Portland, Oregon"></label>
+<label>Project fee (number)<input id="fee" type="number" min="1" step="any" placeholder="2400"></label>
+<label>Currency sign<input id="dev" value="$" maxlength="4"></label>
+<label>Deposit before work starts (optional)<input id="dep" type="number" min="0" step="any" placeholder="720"></label>
+<label>Delivery date<input id="livraisonD" type="date"></label>
+<label>Revision rounds included (optional)<input id="revisions" type="number" min="0" step="1" placeholder="2"></label>
+</div>
+<label style="margin-top:10px">Project and deliverables<textarea id="objet" placeholder="a logo in color and black and white, delivered as SVG and PNG, plus a one-page brand guide"></textarea></label>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+<p id="paytxt"><strong>Payment:</strong> enter a fee.</p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Write deliverables as files, not as effort</h2>
+<p>"Design work for the website" can mean ten pages or ten hours. "Home page and contact page mockups, delivered as Figma files" can be checked on the delivery date. The Project clause prints exactly what you type, so name the files, the formats and the quantity.</p>
+<h2>The deposit</h2>
+<p>A deposit paid before work starts protects the freelancer if the client disappears, and the Deposit clause says it is deducted from the total, so nobody pays twice. A quarter to a half of the fee is a common range. The payment box above shows the share and the balance due. The clause only appears if you fill in a deposit.</p>
+<h2>Revision rounds</h2>
+<p>Unlimited changes are how a fixed fee turns into unpaid work. Write a number. The Revisions clause says that further changes are quoted separately, which keeps the conversation friendly when round three arrives.</p>
+<h2>Who owns the work</h2>
+<p>The Ownership clause passes the final deliverables to the client once the total fee is paid in full. Until then the freelancer keeps them, which is the simplest lever for getting the last invoice paid. The Independent contractor clause states that this is not employment. Tax and labor rules differ by country, so check them for long or exclusive missions.</p>
+
+<div class="app">
+<strong>Signing with the client in the room?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dfreelance-contract">Contract Maker 2027: Agreement</a> has this same Freelance Contract with the same clauses, plus a service agreement, NDA, bill of sale, personal loan, roommate, babysitting or pet sitting and equipment rental templates. Both of you sign with a finger on the screen and the PDF is shared by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs. Also free on this site: a <a href="../nda/">simple NDA</a>, a <a href="../">bill of sale generator</a>, a <a href="../loan/">family loan agreement</a> and a <a href="../roommate/">roommate agreement</a>.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>d+Number(n).toLocaleString("en-US",{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+function pay(fee,dep){if(!(fee>0))return null;const D=dep>0?dep:0;return {pct:Math.round(D/fee*1000)/10,balance:Math.round((fee-D)*100)/100,bad:D>=fee}}
+const C=[["Project", "{nomB} will deliver to {nomA}: {objet}, by {livraison}."], ["Fee", "The total fee is {prix}."], ["Deposit", "A deposit of {acompte} is paid before work starts and deducted from the total fee.", "acompte"], ["Revisions", "The fee includes {revisions} rounds of revisions. Further changes are quoted separately.", "revisions"], ["Ownership", "Ownership of the final deliverables passes to {nomA} once the total fee is paid in full."], ["Independent contractor", "{nomB} works as an independent contractor, not as an employee of {nomA}."], ["Entire agreement", "This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."], ["Signatures", "Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim());v.objet=v.objet.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("fee").value>0?money($("fee").value,d):"";v.acompte=+$("dep").value>0?money($("dep").value,d):"";
+ const r=parseInt($("revisions").value,10);v.revisions=r>0?String(r):"";v.livraison=fd($("livraisonD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+({nomA:"client",nomB:"freelancer",objet:"deliverables",prix:"fee",livraison:"delivery date",dateSignature:"date"}[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h='<h3>Freelance Contract</h3><p class="between">Between '+party("nomA","adresseA","Client",V)+" and "+party("nomB","adresseB","Freelancer",V)+"</p>";
+ C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>Client: '+esc(V.nomA)+'</div><div>Freelancer: '+esc(V.nomB)+'</div></div><p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+ $("out").innerHTML=h;
+ const P=pay(+$("fee").value,+$("dep").value),d=$("dev").value.trim();
+ $("paytxt").innerHTML=!P?"<strong>Payment:</strong> enter a fee.":P.bad?'<strong>Payment:</strong> <span class="miss">The deposit is equal to or above the fee: lower it, or leave it empty if the fee is paid upfront.</span>':(+$("dep").value>0?"<strong>Payment:</strong> deposit "+money($("dep").value,d)+" ("+P.pct+" % of the fee) before work starts, balance "+money(P.balance,d)+" left to pay. Ownership passes to the client once it is paid.":"<strong>Payment:</strong> no deposit, the full "+money($("fee").value,d)+" is left to pay. Ownership passes to the client once it is paid.")}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(+$("fee").value>0)||!$("livraisonD").value){$("msg").textContent="Fill the required fields first.";return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+</script>
+</body>
+</html>
