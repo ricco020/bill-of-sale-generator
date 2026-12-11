@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Loan Agreement Template for Family and Friends (free, printable)</title>
+<meta name="description" content="Free interest-free personal loan agreement between family or friends: lender, borrower, amount, repayment date and optional monthly installments, with a repayment plan check. Print it and sign. Runs in your browser, nothing is sent.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/loan/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Free tool · runs in your browser · nothing is sent or stored</p>
+<h1>Lending money to <em>family or a friend</em>? Write it down.</h1>
+<p>Most loans between relatives go wrong on one question: "when was I supposed to pay you back?". A one-page agreement answers it before it is asked. Fill in the fields: the agreement updates as you type, and the repayment check tells you whether the monthly installments actually finish before the deadline you both agreed on. Print two copies, both sign, each keeps one.</p>
+
+<section class="card">
+<div class="grid">
+<label>Lender name<input id="nomA" placeholder="Maria Lopez"></label>
+<label>Lender address (optional)<input id="adresseA"></label>
+<label>Borrower name<input id="nomB" placeholder="Daniel Lopez"></label>
+<label>Borrower address (optional)<input id="adresseB"></label>
+<label>Date of the agreement<input id="dateSignature" type="date"></label>
+<label>Place of signature (optional)<input id="lieu" placeholder="Phoenix, Arizona"></label>
+<label>Amount lent (number)<input id="montant" type="number" min="1" step="any" placeholder="3000"></label>
+<label>Currency sign<input id="dev" value="$" maxlength="4"></label>
+<label>Repayment date<input id="echeanceD" type="date"></label>
+<label>Monthly installment (optional)<input id="mens" type="number" min="0" step="any" placeholder="250"></label>
+</div>
+<p style="margin-top:12px"><button id="print">Print / save as PDF</button><button id="copy">Copy text</button> <span id="msg"></span></p>
+</section>
+
+<section class="card" id="planbox">
+<strong>Repayment check</strong>
+<p id="plantxt">Enter an amount, a monthly installment and a repayment date.</p>
+<table class="plan" id="plan"></table>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Why no interest clause?</h2>
+<p>This template is for an interest-free loan, which is what most family loans are. Charging interest changes the paperwork: in some countries a loan between relatives above a threshold must be declared, and in the US the IRS can treat a large interest-free loan as partly a gift. If the amount is large, check the local rules before you sign.</p>
+<h2>Installments and the final date</h2>
+<p>The Repayment clause sets a hard deadline. The Installments clause only appears if you fill in a monthly amount. If you set both, make sure they agree: 3,000 at 250 a month is 12 payments, so the deadline must be at least 12 months after the first one. The check above does that math for you, assuming the first installment is due one month after the agreement.</p>
+<h2>Paying back early</h2>
+<p>The Early repayment clause lets the borrower pay back all or part of the money sooner, at no extra cost. Keep proof of every payment: a bank transfer with a reference line is better than cash.</p>
+
+<div class="app">
+<strong>Signing at the kitchen table?</strong> The Android app <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dloan-agreement">Contract Maker 2027: Agreement</a> has this same Personal Loan Agreement with the same clauses, plus a bill of sale, service agreement, freelance contract, NDA, roommate, babysitting or pet sitting and equipment rental templates. Both of you sign with a finger on the screen and the PDF is shared by email or any app. No account, data stays on the phone. With ads, a single clean export or Pro for unlimited PDFs. Also free on this site: a <a href="../">bill of sale generator</a>.
+</div>
+<p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>d+Number(n).toLocaleString("en-US",{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu"].forEach(k=>v[k]=$(k).value.trim());
+ const d=$("dev").value.trim();v.prix=$("montant").value?money($("montant").value,d):"";v.mensualite=+$("mens").value>0?money($("mens").value,d):"";
+ v.echeance=fd($("echeanceD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" in "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+({nomA:"lender",nomB:"borrower",prix:"amount",echeance:"repayment date",dateSignature:"date"}[k]||k)+']</span>')}
+const C=[["Loan","{nomA} lends {prix} to {nomB}, who acknowledges receiving it."],
+["Repayment","{nomB} agrees to repay the full amount no later than {echeance}."],
+["Installments","Repayment is made in monthly installments of {mensualite}.","mensualite"],
+["Early repayment","{nomB} may repay all or part of the amount early, at no extra cost."],
+["Entire agreement","This document is the entire agreement between {nomA} and {nomB} on its subject. Any change must be made in writing and signed by both parties."],
+["Signatures","Signed on {dateSignature}{lieuTexte}, in two copies, one for each party."]];
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function addM(d,m){const x=new Date(d);const day=x.getDate();x.setMonth(x.getMonth()+m);if(x.getDate()!==day)x.setDate(0);return x}
+function plan(){const A=+$("montant").value,M=+$("mens").value,s=$("dateSignature").value,e=$("echeanceD").value,d=$("dev").value.trim();
+ const t=$("plan");t.innerHTML="";if(!(A>0&&M>0&&s)){$("plantxt").textContent="Enter an amount, a monthly installment and a date of agreement.";return}
+ const n=Math.ceil(A/M-1e-9),last=Math.round((A-M*(n-1))*100)/100,start=new Date(s+"T12:00:00"),end=addM(start,n);
+ let h="<tr><th>#</th><th>Due</th><th>Payment</th><th>Left after</th></tr>",left=A;
+ for(let i=1;i<=n;i++){const p=i<n?M:last;left=Math.round((left-p)*100)/100;if(n<=36||i<=3||i>n-3)h+=`<tr><td>${i}</td><td>${fd(addM(start,i).toISOString().slice(0,10))}</td><td>${money(p,d)}</td><td>${money(left,d)}</td></tr>`;else if(i===4)h+="<tr><td colspan=4>...</td></tr>"}
+ t.innerHTML=h;let msg=`${n} payment${n>1?"s":""}: ${n>1?(n-1)+" of "+money(M,d)+" and a last one of "+money(last,d):money(last,d)}. Last payment due ${fd(end.toISOString().slice(0,10))}.`;
+ if(e){const E=new Date(e+"T12:00:00");msg+=end<=E?' <span class="ok">Fits before the repayment date.</span>':` <span class="miss">Ends after the repayment date: raise the installment to at least ${money(Math.ceil(A/Math.max(1,monthsBetween(start,E))*100)/100,d)} or move the date.</span>`}
+ $("plantxt").innerHTML=msg}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(addM(a,m)>b)m--;return m}
+function render(){const V=vals();let h='<h3>Personal Loan Agreement</h3><p class="between">Between '+party("nomA","adresseA","Lender",V)+" and "+party("nomB","adresseB","Borrower",V)+"</p>";
+ C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+c[0]+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>Lender: '+esc(V.nomA)+'</div><div>Borrower: '+esc(V.nomB)+'</div></div><p class="note">Template for information only. Not legal advice. Laws vary by country: check with a qualified professional for important contracts.</p>';
+ $("out").innerHTML=h;plan()}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("montant").value||!$("echeanceD").value){$("msg").textContent="Fill the required fields first.";return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent="Copied.")};
+</script>
+</body>
+</html>
