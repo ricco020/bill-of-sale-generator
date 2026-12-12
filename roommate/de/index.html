@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miete in der WG fair aufteilen (Rechner + kostenlose WG-Vereinbarung)</title>
+<meta name="description" content="Kostenloser Rechner, der die Miete nach Zimmergröße aufteilt, Gemeinschaftsflächen zu gleichen Teilen, dazu eine WG-Vereinbarung zum Ausdrucken und Unterschreiben. Läuft im Browser, nichts wird gesendet.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Kostenloses Tool · läuft im Browser · nichts wird gesendet oder gespeichert</p>
+<h1>Zwei Mitbewohner, eine Miete: <em>fair aufteilen</em>, dann unterschreiben.</h1>
+<p>Halbe-halbe wirkt fair, bis ein Zimmer doppelt so groß ist wie das andere. Beginnen Sie mit dem Rechner: er teilt die Miete nach Zimmergröße, Gemeinschaftsflächen (Küche, Wohnzimmer, Bad) zu gleichen Teilen. Dann die Vereinbarung ausfüllen: Mietanteil, Aufteilung der Nebenkosten und Hausregeln. Zweimal ausdrucken, beide unterschreiben, jeder behält ein Exemplar.</p>
+
+<section class="card">
+<strong>Mietaufteilung nach Zimmergröße</strong>
+<div class="grid" style="margin-top:8px">
+<label>Gesamtmiete pro Monat<input id="loyer" type="number" min="0" step="any" value="1200"></label>
+<label>Währungszeichen<input id="dev" value="€" maxlength="4"></label>
+<label>Zimmer 1 (m²)<input id="ch1" type="number" min="0" step="any" value="14"></label>
+<label>Zimmer 2 (m²)<input id="ch2" type="number" min="0" step="any" value="10"></label>
+<label>Gemeinschaftsfläche (m²)<input id="com" type="number" min="0" step="any" value="40"></label>
+</div>
+<p id="split"></p>
+<button id="use">Anteil von Mitbewohner 2 in die Vereinbarung übernehmen</button>
+</section>
+
+<section class="card">
+<div class="grid">
+<label>Name Mitbewohner 1<input id="nomA" placeholder="Lena Fischer"></label>
+<label>Name Mitbewohner 2<input id="nomB" placeholder="Tim Becker"></label>
+<label>Datum der Vereinbarung<input id="dateSignature" type="date"></label>
+<label>Ort der Unterzeichnung (optional)<input id="lieu" placeholder="Berlin"></label>
+<label>Adresse der Wohnung<input id="objet" placeholder="Sonnenallee 120, 12045 Berlin, 3. OG"></label>
+<label>Mietanteil von Mitbewohner 2<input id="prix"></label>
+</div>
+<label style="margin-top:10px">Aufteilung der Nebenkosten<textarea id="charges" placeholder="Strom, Gas und Internet 50/50, bis zum 5. jedes Monats an Mitbewohner 1"></textarea></label>
+<label style="margin-top:10px">Hausregeln (optional: Putzen, Besuch, Ruhezeiten)<textarea id="regles" placeholder="Küche am selben Abend aufräumen, Übernachtungsbesuch höchstens 2 Nächte pro Woche, Ruhe ab 22 Uhr unter der Woche"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drucken / als PDF speichern</button><button id="copy">Text kopieren</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Die Formel</h2>
+<p>Jeder zahlt Miete x (eigenes Zimmer + halbe Gemeinschaftsfläche) / (Zimmer 1 + Zimmer 2 + Gemeinschaftsfläche). Bei 1.200 € Miete, Zimmern von 14 und 10 m² und 40 m² Gemeinschaftsfläche zahlt Mitbewohner 1 637,50 € und Mitbewohner 2 562,50 €. Ein eigenes Bad oder ein Balkon kann zur Zimmergröße dessen gezählt werden, der ihn nutzt.</p>
+<h2>Das ist nicht Ihr Mietvertrag</h2>
+<p>Der Mietvertrag mit dem Vermieter regelt weiter, wer ihm was schuldet. Stehen beide im Mietvertrag, haften sie in der Regel als Gesamtschuldner: der Vermieter kann die volle Miete von jedem verlangen. Ist einer Hauptmieter und der andere Untermieter, braucht die Untervermietung die Erlaubnis des Vermieters (§ 540 BGB). Die WG-Vereinbarung regelt nur, was zwischen Ihnen beiden gilt, und sagt das in ihrer Klausel zum Mietvertrag.</p>
+
+<div class="app">
+<strong>Sie ziehen am Wochenende ein?</strong> Die Android-App <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Droommate-agreement-de">Contract Maker 2027</a> enthält genau diese WG-Vereinbarung mit denselben Klauseln auf Deutsch, dazu 7 weitere Vorlagen (Kaufvertrag, Darlehen, Dienstleistungsvertrag, Freelancer-Vertrag, Geheimhaltungsvereinbarung, Babysitting oder Tierbetreuung, Vermietung von Gegenständen). Beide unterschreiben mit dem Finger auf dem Display, und das PDF wird geteilt. Ohne Konto, die Daten bleiben auf dem Handy. Mit Werbung, ein einzelner Export oder Pro für unbegrenzte PDFs. Ebenfalls kostenlos auf dieser Seite: <a href="../../de/">privater Kaufvertrag</a>, <a href="../../loan/de/">Darlehensvertrag</a>.
+</div>
+<p class="note">Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.</p>
+<p class="note">Andere Sprachen: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a></p>
+</main>
+<script>
+const D={"C": [["Wohnung", "{nomA} und {nomB} teilen die Wohnung in {objet}."], ["Miete", "{nomB} zahlt monatlich einen Mietanteil von {prix}."], ["Nebenkosten", "Die Nebenkosten werden wie folgt aufgeteilt: {charges}."], ["Hausregeln", "Die Mitbewohner verpflichten sich zu folgenden Hausregeln: {regles}.", "regles"], ["Mietvertrag", "Diese Vereinbarung gilt nur zwischen den Mitbewohnern und ersetzt nicht den mit dem Vermieter geschlossenen Mietvertrag."], ["Vollständige Vereinbarung", "Dieses Dokument ist die vollständige Vereinbarung zwischen {nomA} und {nomB}. Änderungen bedürfen der Schriftform und der Unterschrift beider Parteien."], ["Unterschriften", "Unterzeichnet am {dateSignature}{lieuTexte}, in zwei Ausfertigungen, je eine für jede Partei."]], "titre": "WG-Vereinbarung", "A": "Mitbewohner 1", "Bn": "Mitbewohner 2", "entre": "Zwischen", "et": "und", "em": "in", "ment": "Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.", "miss": {"nomA": "Mitbewohner 1", "nomB": "Mitbewohner 2", "objet": "Adresse", "prix": "Mietanteil", "charges": "Nebenkosten", "dateSignature": "Datum"}, "loc": "de-DE", "need": "Bitte zuerst die Pflichtfelder ausfüllen.", "ok": "Kopiert.", "sp": {"ask": "Miete und Größen eingeben.", "p1": "Mitbewohner 1 zahlt", "p2": "Mitbewohner 2 zahlt", "half": "Halbe-halbe wären"}, "after": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const num=n=>Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+const money=(n,d)=>D.after?num(n)+" "+d:d+" "+num(n);
+const S=D.sp;let share2="";
+function split(){const R=+$("loyer").value,a=+$("ch1").value,b=+$("ch2").value,c=+$("com").value,d=$("dev").value.trim(),T=a+b+c;
+ if(!(R>0&&T>0)){$("split").textContent=S.ask;share2="";return}
+ const p1=Math.round(R*(a+c/2)/T*100)/100,p2=Math.round((R-p1)*100)/100;share2=money(p2,d);const q1=+(p1/R*100).toFixed(1);
+ $("split").innerHTML=`${S.p1} <strong>${money(p1,d)}</strong> (${q1.toLocaleString(D.loc)} %), ${S.p2} <strong>${money(p2,d)}</strong> (${(+(100-q1).toFixed(1)).toLocaleString(D.loc)} %). ${S.half} ${money(R/2,d)}.`}
+function vals(){const v={};["nomA","nomB","lieu","objet","prix","charges","regles"].forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function render(){split();const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+fill("{nomA}",V)+" ("+esc(D.A)+") "+esc(D.et)+" "+fill("{nomB}",V)+" ("+esc(D.Bn)+")</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("use").onclick=()=>{if(share2){$("prix").value=share2;render()}};
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(["nomA","nomB","objet","prix","charges"].some(k=>!$(k).value.trim())){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
