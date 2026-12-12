@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contratto di prestito tra privati (modello gratuito con piano di rate)</title>
+<meta name="description" content="Modello gratuito di contratto di prestito tra familiari o amici, con verifica che le rate mensili finiscano entro la data di rimborso. Compila, stampa, firma. Funziona nel browser, nulla viene inviato.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/it/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/it/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Strumento gratuito · funziona nel browser · nulla viene inviato né salvato</p>
+<h1>Presti dei soldi a <em>un familiare o a un amico</em>? Mettilo per iscritto.</h1>
+<p>La maggior parte dei prestiti in famiglia si guasta per una sola domanda: «entro quando dovevo restituirteli?». Un contratto di una pagina risponde prima che qualcuno la faccia. Compila i campi: il contratto si aggiorna mentre scrivi, e la verifica delle rate ti dice se le rate mensili finiscono prima della data concordata. Stampalo in due copie, firmate entrambi, ognuno tiene la sua.</p>
+
+<section class="card">
+<div class="grid">
+<label>Nome del prestatore<input id="nomA" placeholder="Giulia Rossi"></label>
+<label>Indirizzo del prestatore (facoltativo)<input id="adresseA"></label>
+<label>Nome del mutuatario<input id="nomB" placeholder="Luca Rossi"></label>
+<label>Indirizzo del mutuatario (facoltativo)<input id="adresseB"></label>
+<label>Data del contratto<input id="dateSignature" type="date"></label>
+<label>Luogo della firma (facoltativo)<input id="lieu" placeholder="Torino"></label>
+<label>Importo prestato (numero)<input id="montant" type="number" min="1" step="any" placeholder="3000"></label>
+<label>Simbolo della valuta<input id="dev" value="€" maxlength="4"></label>
+<label>Data di rimborso<input id="echeanceD" type="date"></label>
+<label>Rata mensile (facoltativa)<input id="mens" type="number" min="0" step="any" placeholder="250"></label>
+</div>
+<p style="margin-top:12px"><button id="print">Stampa / salva in PDF</button><button id="copy">Copia il testo</button> <span id="msg"></span></p>
+</section>
+
+<section class="card" id="planbox">
+<strong>Verifica delle rate</strong>
+<p id="plantxt"></p>
+<table class="plan" id="plan"></table>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>E gli interessi?</h2>
+<p>Questo modello non contiene una clausola sugli interessi. Il codice civile (art. 1815) prevede che il mutuatario debba gli interessi salvo diversa volontà delle parti: se il prestito è gratuito, come la maggior parte dei prestiti in famiglia, scrivetelo a mano sotto la clausola Prestito («Il prestito è senza interessi») prima di firmare. Registrare la scrittura privata all’Agenzia delle Entrate le dà una data certa, utile se un giorno bisogna dimostrare che era un prestito e non una donazione.</p>
+<h2>Rate e data di rimborso</h2>
+<p>La clausola Rimborso fissa una data limite. La clausola Rate compare solo se indichi un importo mensile. Se compili entrambi, devono essere coerenti: 3.000 € a 250 € al mese fanno 12 rate, quindi la data limite deve cadere almeno 12 mesi dopo la prima. La verifica qui sopra fa il calcolo, con la prima rata un mese dopo la data del contratto.</p>
+<h2>Restituire prima</h2>
+<p>La clausola Rimborso anticipato permette al mutuatario di restituire tutto o parte dell’importo prima, senza costi aggiuntivi. Conservate una prova di ogni versamento: un bonifico con causale vale più del contante, che sopra i 5.000 € non è ammesso.</p>
+
+<div class="app">
+<strong>Firmate al tavolo di cucina?</strong> L’app Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=it&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dloan-agreement-it">Contract Maker 2027</a> contiene questo stesso contratto di prestito con le stesse clausole in italiano, e altri 7 modelli (compravendita tra privati, prestazione di servizi, freelance, accordo di riservatezza, coabitazione, babysitter o pet sitter, noleggio di oggetti). Firmate entrambi con il dito sullo schermo e il PDF si condivide. Senza account, i dati restano sul telefono. Con pubblicità, un’esportazione singola o Pro per PDF illimitati. Gratis anche su questo sito: il <a href="../../it/">contratto di compravendita tra privati</a>.
+</div>
+<p class="note">Modello a scopo informativo. Non è una consulenza legale. Le leggi variano da paese a paese: consultare un professionista qualificato per i contratti importanti.</p>
+<p class="note">Altre lingue: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a></p>
+</main>
+<script>
+const D={"C": [["Prestito", "{nomA} presta {prix} a {nomB}, che ne dichiara la ricezione."], ["Rimborso", "{nomB} si impegna a rimborsare l'intero importo entro il {echeance}."], ["Rate", "Il rimborso avviene in rate mensili di {mensualite}.", "mensualite"], ["Rimborso anticipato", "{nomB} può rimborsare tutto o parte dell'importo in anticipo, senza costi aggiuntivi."], ["Accordo completo", "Questo documento costituisce l'accordo completo tra {nomA} e {nomB} sull'oggetto indicato. Qualsiasi modifica deve essere fatta per iscritto e firmata da entrambe le parti."], ["Firme", "Firmato il {dateSignature}{lieuTexte}, in due copie, una per ciascuna parte."]], "titre": "Contratto di prestito personale", "A": "Prestatore", "Bn": "Mutuatario", "entre": "Tra", "et": "e", "em": "a", "ment": "Modello a scopo informativo. Non è una consulenza legale. Le leggi variano da paese a paese: consultare un professionista qualificato per i contratti importanti.", "miss": {"nomA": "prestatore", "nomB": "mutuatario", "prix": "importo", "echeance": "data di rimborso", "dateSignature": "data"}, "loc": "it-IT", "need": "Compila prima i campi obbligatori.", "ok": "Copiato.", "pl": {"box": "Verifica delle rate", "ask": "Inserisci importo, rata mensile e data del contratto.", "th": ["N.", "Scadenza", "Rata", "Residuo"], "one": "rata", "many": "rate", "of": "da", "lastone": "e un’ultima da", "due": "Ultima rata il", "fits": "Finisce prima della data di rimborso.", "late1": "Finisce dopo la data di rimborso: porta la rata ad almeno", "late2": "o sposta la data."}, "after": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.after?s+" "+d:d+" "+s};
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu"].forEach(k=>v[k]=$(k).value.trim());
+ const d=$("dev").value.trim();v.prix=$("montant").value?money($("montant").value,d):"";v.mensualite=+$("mens").value>0?money($("mens").value,d):"";
+ v.echeance=fd($("echeanceD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function addM(d,m){const x=new Date(d);const day=x.getDate();x.setMonth(x.getMonth()+m);if(x.getDate()!==day)x.setDate(0);return x}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(addM(a,m)>b)m--;return m}
+const P=D.pl;
+function plan(){const A=+$("montant").value,M=+$("mens").value,s=$("dateSignature").value,e=$("echeanceD").value,d=$("dev").value.trim();
+ const t=$("plan");t.innerHTML="";if(!(A>0&&M>0&&s)){$("plantxt").textContent=P.ask;return}
+ const n=Math.ceil(A/M-1e-9),last=Math.round((A-M*(n-1))*100)/100,start=new Date(s+"T12:00:00"),end=addM(start,n);
+ let h="<tr>"+P.th.map(x=>"<th>"+x+"</th>").join("")+"</tr>",left=A;
+ for(let i=1;i<=n;i++){const p=i<n?M:last;left=Math.round((left-p)*100)/100;if(n<=36||i<=3||i>n-3)h+=`<tr><td>${i}</td><td>${fd(addM(start,i).toISOString().slice(0,10))}</td><td>${money(p,d)}</td><td>${money(left,d)}</td></tr>`;else if(i===4)h+="<tr><td colspan=4>...</td></tr>"}
+ t.innerHTML=h;let msg=`${n} ${n>1?P.many:P.one}: ${n>1?(n-1)+" "+P.of+" "+money(M,d)+" "+P.lastone+" "+money(last,d):money(last,d)}. ${P.due} ${fd(end.toISOString().slice(0,10))}.`;
+ if(e){const E=new Date(e+"T12:00:00");msg+=end<=E?' <span class="ok">'+P.fits+'</span>':' <span class="miss">'+P.late1+" "+money(Math.ceil(A/Math.max(1,monthsBetween(start,E))*100)/100,d)+" "+P.late2+"</span>"}
+ $("plantxt").innerHTML=msg}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",D.A,V)+" "+esc(D.et)+" "+party("nomB","adresseB",D.Bn,V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;plan()}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("montant").value||!$("echeanceD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
