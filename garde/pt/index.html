@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acordo de babá ou pet sitter (modelo grátis para imprimir)</title>
+<meta name="description" content="Modelo grátis de acordo para babá ou cuidador de pets: quem é cuidado, dias e horários, valor com a unidade, contato de emergência e cancelamento com 24 horas. Preencha, imprima e assinem. Roda no navegador.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Ferramenta grátis · roda no navegador · nada é enviado nem guardado</p>
+<h1>Vai deixar seu filho ou seu pet com alguém? <em>Combine por escrito.</em></h1>
+<p>Uma babá ou um pet sitter indicado por um vizinho costuma ser combinado por mensagem. Funciona até o dia em que os planos mudam ou algo dá errado. Este acordo de uma página fixa quem é cuidado, os dias e horários, o valor, quem chamar numa emergência e o aviso para cancelar. Preencha os campos: o acordo se atualiza enquanto você digita e o quadro de estimativa multiplica o valor pela reserva. Imprima duas vias, os dois assinam, cada um fica com uma.</p>
+
+<section class="card">
+<div class="grid">
+<label>Cliente (pai, mãe ou tutor do pet)<input id="nomA" placeholder="Juliana Ribeiro"></label>
+<label>Endereço do cliente (opcional)<input id="adresseA"></label>
+<label>Nome do cuidador<input id="nomB" placeholder="Bruna Alves"></label>
+<label>Endereço do cuidador (opcional)<input id="adresseB"></label>
+<label>Data do acordo<input id="dateSignature" type="date"></label>
+<label>Local da assinatura (opcional)<input id="lieu" placeholder="Porto Alegre, RS"></label>
+<label>Quem é cuidado<input id="objet" placeholder="nosso cachorro Thor e a gata Mel"></label>
+<label>Contato de emergência<input id="urgence" placeholder="Dra. Paula, Clínica Vet Centro, (51) 0000-0000"></label>
+<label>Valor (número)<input id="rate" type="number" min="0" step="any" placeholder="60"></label>
+<label>Moeda<input id="dev" value="R$" maxlength="4"></label>
+<label>O valor é cobrado<select id="unit"><option value="hour">por hora</option><option value="visit" selected>por visita</option><option value="day">por dia</option><option value="night">por noite</option></select></label>
+<label>Quantidade (horas, visitas, dias ou noites)<input id="qty" type="number" min="0" step="any" placeholder="10"></label>
+</div>
+<label style="margin-top:10px">Dias e horários<textarea id="horaires" placeholder="de 23 a 27 de dezembro, duas visitas por dia às 8h e às 18h"></textarea></label>
+<p style="margin-top:12px"><button id="print">Imprimir / salvar em PDF</button><button id="copy">Copiar texto</button> <span id="msg"></span></p>
+<p id="esttxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Escreva o valor com a unidade</h2>
+<p>“60” não é um valor. A cláusula Valor imprime exatamente o que o quadro mostra, por exemplo “R$ 60 por visita”, para ninguém discutir depois se era por visita ou por dia. A estimativa é só uma ajuda: ela não sai no acordo, porque reservas costumam ganhar ou perder um dia.</p>
+<h2>O contato de emergência</h2>
+<p>A cláusula Emergências diz que o cuidador liga primeiro para esse contato. Para um pet, muitas vezes é o veterinário, com nome da clínica e telefone. Para uma criança, o celular de um dos pais ou de um parente próximo. Coloque o número completo.</p>
+<h2>Cancelamento</h2>
+<p>A cláusula Cancelamento dá 24 horas de aviso para os dois lados. Protege o cuidador que recusou outro trabalho para as suas datas, e você se ele cancelar na última hora.</p>
+<h2>No Brasil</h2>
+<p>Uma babá que trabalha mais de dois dias por semana para a mesma família pode ser considerada empregada doméstica (Lei Complementar 150/2015), com carteira assinada e eSocial. Este acordo serve para reservas avulsas: visitas de pet sitter, uma noite de babá, uma semana de férias.</p>
+
+<div class="app">
+<strong>Vão assinar na porta?</strong> O app Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=pt-BR&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpet-sitting-agreement-pt">Contract Maker 2027</a> tem este mesmo acordo com as mesmas cláusulas em português, e mais 7 modelos (compra e venda, empréstimo, prestação de serviços, freelance, confidencialidade, divisão de moradia, aluguel de objeto). Os dois assinam com o dedo na tela e o PDF é compartilhado. Sem conta, os dados ficam no celular. Com anúncios, uma exportação avulsa ou Pro para PDFs ilimitados. Também grátis neste site: <a href="../../freelance/pt/">contrato freelancer</a>, <a href="../../roommate/pt/">acordo entre colegas de casa</a>, <a href="../../pt/">contrato de compra e venda</a>.
+</div>
+<p class="note">Modelo apenas informativo. Não é aconselhamento jurídico. As leis variam de país para país: consulte um profissional qualificado para contratos importantes.</p>
+<p class="note">Outras línguas: <a href="../" hreflang="en">English</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a></p>
+</main>
+<script>
+const D={"C": [["Cuidados", "{nomB} compromete-se a cuidar de {objet} nos seguintes dias e horários: {horaires}."], ["Valor", "{nomA} paga a {nomB} o valor de {prix}."], ["Emergências", "Em caso de emergência, {nomB} contata primeiro {urgence}."], ["Cancelamento", "Qualquer uma das partes pode cancelar um agendamento avisando a outra com pelo menos 24 horas de antecedência."], ["Acordo integral", "Este documento constitui o acordo integral entre {nomA} e {nomB} sobre o seu objeto. Qualquer alteração deve ser feita por escrito e assinada pelas duas partes."], ["Assinaturas", "Assinado em {dateSignature}{lieuTexte}, em duas vias, uma para cada parte."]], "titre": "Acordo de babá ou cuidador de pets", "A": "Cliente", "Bn": "Cuidador", "entre": "Entre", "et": "e", "em": "em", "ment": "Modelo apenas informativo. Não é aconselhamento jurídico. As leis variam de país para país: consulte um profissional qualificado para contratos importantes.", "miss": {"nomA": "cliente", "nomB": "cuidador", "objet": "quem é cuidado", "horaires": "dias e horários", "prix": "valor", "urgence": "contato de emergência", "dateSignature": "data"}, "loc": "pt-BR", "need": "Preencha antes os campos obrigatórios.", "ok": "Copiado.", "est": {"lab": "Estimativa:", "ask": "informe um valor e uma quantidade.", "note": "(só uma ajuda, não sai no acordo)."}, "pre": true, "units": {"hour": ["por hora", "hora", "horas"], "visit": ["por visita", "visita", "visitas"], "day": ["por dia", "dia", "dias"], "night": ["por noite", "noite", "noites"]}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.pre?d+" "+s:s+" "+d};
+const UNIT=D.units,Y=D.est,num=n=>Number(n).toLocaleString(D.loc);
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet","horaires","urgence"].forEach(k=>v[k]=$(k).value.trim());v.horaires=v.horaires.replace(/\.$/,"");v.urgence=v.urgence.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("rate").value>0?money($("rate").value,d)+" "+UNIT[$("unit").value][0]:"";v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const r=+$("rate").value,q=+$("qty").value,u=UNIT[$("unit").value],d=$("dev").value.trim(),L="<strong>"+Y.lab+"</strong> ";
+ $("esttxt").innerHTML=r>0&&q>0?L+num(q)+" "+(q===1?u[1]:u[2])+" x "+money(r,d)+" = "+money(Math.round(r*q*100)/100,d)+" "+Y.note:L+Y.ask}
+document.addEventListener("input",render);document.addEventListener("change",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!$("horaires").value.trim()||!(+$("rate").value>0)||!$("urgence").value.trim()){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>

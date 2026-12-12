@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Betreuungsvertrag für Babysitter oder Tiersitter (kostenlose Vorlage)</title>
+<meta name="description" content="Kostenlose Vorlage für einen Babysitter- oder Tiersitter-Vertrag: wer betreut wird, Tage und Zeiten, Preis mit Einheit, Notfallkontakt und Absage 24 Stunden vorher. Ausfüllen, ausdrucken, unterschreiben. Läuft im Browser.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Kostenloses Tool · läuft im Browser · nichts wird gesendet oder gespeichert</p>
+<h1>Sie lassen Ihr Kind oder Ihr Haustier betreuen? <em>Halten Sie es schriftlich fest.</em></h1>
+<p>Babysitter oder Tiersitter aus der Nachbarschaft werden meist per Nachricht gebucht. Das hält, bis sich Pläne ändern oder etwas schiefgeht. Dieser einseitige Vertrag legt fest, wer betreut wird, Tage und Zeiten, den Preis, wen man im Notfall anruft und wie früh abgesagt werden muss. Füllen Sie die Felder aus: der Vertrag aktualisiert sich beim Tippen, und das Schätzfeld multipliziert den Preis mit der Buchung. Zweimal ausdrucken, beide unterschreiben, jeder behält ein Exemplar.</p>
+
+<section class="card">
+<div class="grid">
+<label>Auftraggeber (Eltern oder Tierhalter)<input id="nomA" placeholder="Katrin Vogel"></label>
+<label>Adresse des Auftraggebers (optional)<input id="adresseA"></label>
+<label>Name der Betreuungsperson<input id="nomB" placeholder="Mia Hoffmann"></label>
+<label>Adresse der Betreuungsperson (optional)<input id="adresseB"></label>
+<label>Datum des Vertrags<input id="dateSignature" type="date"></label>
+<label>Ort der Unterzeichnung (optional)<input id="lieu" placeholder="Köln"></label>
+<label>Wer betreut wird<input id="objet" placeholder="unser Hund Bruno und Katze Lilli"></label>
+<label>Notfallkontakt<input id="urgence" placeholder="Dr. Schulz, Tierarztpraxis am Markt, 0221 000000"></label>
+<label>Preis (Zahl)<input id="rate" type="number" min="0" step="any" placeholder="15"></label>
+<label>Währung<input id="dev" value="€" maxlength="4"></label>
+<label>Der Preis gilt<select id="unit"><option value="hour">pro Stunde</option><option value="visit" selected>pro Besuch</option><option value="day">pro Tag</option><option value="night">pro Nacht</option></select></label>
+<label>Wie viele (Stunden, Besuche, Tage oder Nächte)<input id="qty" type="number" min="0" step="any" placeholder="10"></label>
+</div>
+<label style="margin-top:10px">Tage und Zeiten<textarea id="horaires" placeholder="23. bis 27. Dezember, zwei Besuche am Tag um 8 und 18 Uhr"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drucken / als PDF speichern</button><button id="copy">Text kopieren</button> <span id="msg"></span></p>
+<p id="esttxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Den Preis mit Einheit angeben</h2>
+<p>„15“ ist kein Preis. Die Klausel Vergütung druckt genau, was das Feld anzeigt, zum Beispiel „15 € pro Besuch“, damit später niemand streitet, ob pro Besuch oder pro Tag gemeint war. Die Schätzung ist nur eine Hilfe: sie wird nicht gedruckt, weil Buchungen oft um einen Tag länger oder kürzer werden.</p>
+<h2>Der Notfallkontakt</h2>
+<p>Die Klausel Notfälle sagt, dass die Betreuungsperson zuerst diesen Kontakt anruft. Bei einem Tier ist das oft die Tierarztpraxis mit Namen und Nummer, bei einem Kind ein Elternteil oder ein naher Verwandter. Tragen Sie die vollständige Nummer ein.</p>
+<h2>Absage</h2>
+<p>Die Klausel Stornierung gibt beiden Seiten 24 Stunden Vorlauf. Sie schützt die Betreuungsperson, die für Ihre Termine andere Aufträge abgelehnt hat, und Sie, falls sie kurzfristig absagt.</p>
+<h2>In Deutschland</h2>
+<p>Wer regelmäßig einen Babysitter im eigenen Haushalt bezahlt, meldet ihn als Minijob über das Haushaltsscheckverfahren der Minijob-Zentrale an und kann die Kosten steuerlich geltend machen. Dieser Vertrag regelt die Betreuung selbst, er ersetzt die Anmeldung nicht.</p>
+
+<div class="app">
+<strong>Sie unterschreiben an der Tür?</strong> Die Android-App <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dpet-sitting-agreement-de">Contract Maker 2027</a> enthält genau diesen Vertrag mit denselben Klauseln auf Deutsch, dazu 7 weitere Vorlagen (Kaufvertrag, Darlehen, Dienstleistungsvertrag, Freelancer-Vertrag, Geheimhaltung, WG-Vereinbarung, Vermietung von Gegenständen). Beide unterschreiben mit dem Finger auf dem Display, und das PDF wird geteilt. Ohne Konto, die Daten bleiben auf dem Handy. Mit Werbung, ein einzelner Export oder Pro für unbegrenzte PDFs. Ebenfalls kostenlos auf dieser Seite: <a href="../../freelance/de/">Freelancer-Vertrag</a>, <a href="../../roommate/de/">WG-Vereinbarung</a>, <a href="../../de/">privater Kaufvertrag</a>.
+</div>
+<p class="note">Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.</p>
+<p class="note">Andere Sprachen: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a></p>
+</main>
+<script>
+const D={"C": [["Betreuung", "{nomB} verpflichtet sich, {objet} an folgenden Tagen und Uhrzeiten zu betreuen: {horaires}."], ["Vergütung", "{nomA} vergütet {nomB} mit {prix}."], ["Notfälle", "Im Notfall kontaktiert {nomB} zuerst {urgence}."], ["Stornierung", "Jede Partei kann eine Buchung mit mindestens 24 Stunden Vorankündigung stornieren."], ["Vollständige Vereinbarung", "Dieses Dokument ist die vollständige Vereinbarung zwischen {nomA} und {nomB}. Änderungen bedürfen der Schriftform und der Unterschrift beider Parteien."], ["Unterschriften", "Unterzeichnet am {dateSignature}{lieuTexte}, in zwei Ausfertigungen, je eine für jede Partei."]], "titre": "Betreuungsvertrag (Kinder oder Tiere)", "A": "Auftraggeber", "Bn": "Betreuungsperson", "entre": "Zwischen", "et": "und", "em": "in", "ment": "Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.", "miss": {"nomA": "Auftraggeber", "nomB": "Betreuungsperson", "objet": "wer betreut wird", "horaires": "Tage und Zeiten", "prix": "Preis", "urgence": "Notfallkontakt", "dateSignature": "Datum"}, "loc": "de-DE", "need": "Bitte zuerst die Pflichtfelder ausfüllen.", "ok": "Kopiert.", "est": {"lab": "Schätzung:", "ask": "Preis und Anzahl eingeben.", "note": "(nur eine Hilfe, wird nicht im Vertrag gedruckt)."}, "pre": false, "units": {"hour": ["pro Stunde", "Stunde", "Stunden"], "visit": ["pro Besuch", "Besuch", "Besuche"], "day": ["pro Tag", "Tag", "Tage"], "night": ["pro Nacht", "Nacht", "Nächte"]}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.pre?d+" "+s:s+" "+d};
+const UNIT=D.units,Y=D.est,num=n=>Number(n).toLocaleString(D.loc);
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet","horaires","urgence"].forEach(k=>v[k]=$(k).value.trim());v.horaires=v.horaires.replace(/\.$/,"");v.urgence=v.urgence.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("rate").value>0?money($("rate").value,d)+" "+UNIT[$("unit").value][0]:"";v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const r=+$("rate").value,q=+$("qty").value,u=UNIT[$("unit").value],d=$("dev").value.trim(),L="<strong>"+Y.lab+"</strong> ";
+ $("esttxt").innerHTML=r>0&&q>0?L+num(q)+" "+(q===1?u[1]:u[2])+" x "+money(r,d)+" = "+money(Math.round(r*q*100)/100,d)+" "+Y.note:L+Y.ask}
+document.addEventListener("input",render);document.addEventListener("change",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!$("horaires").value.trim()||!(+$("rate").value>0)||!$("urgence").value.trim()){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
