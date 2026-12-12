@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freelancer-Vertrag (kostenlose Vorlage zum Ausdrucken)</title>
+<meta name="description" content="Kostenlose Vorlage für einen Freelancer-Vertrag: Leistungen, Honorar, Anzahlung, Korrekturschleifen und Eigentum an der Arbeit, mit Berechnung von Anzahlung und Restbetrag. Ausfüllen, ausdrucken, unterschreiben. Läuft im Browser, nichts wird gesendet.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Kostenloses Tool · läuft im Browser · nichts wird gesendet oder gespeichert</p>
+<h1>Sie starten einen Freelance-Auftrag? <em>Umfang und Honorar auf eine Seite.</em></h1>
+<p>Die meisten Streitigkeiten bei Freelance-Aufträgen kommen von drei Dingen, die niemand aufgeschrieben hat: was genau geliefert wird, wie viele Korrekturschleifen enthalten sind und ab wann die Arbeit dem Kunden gehört. Dieser einseitige Vertrag hält sie fest. Füllen Sie die Felder aus: der Vertrag aktualisiert sich beim Tippen, und das Zahlungsfeld zeigt den Anteil der Anzahlung und den offenen Restbetrag. Zweimal ausdrucken, beide unterschreiben, jeder behält ein Exemplar.</p>
+
+<section class="card">
+<div class="grid">
+<label>Name des Kunden<input id="nomA" placeholder="Hafen Kaffee GmbH"></label>
+<label>Adresse des Kunden (optional)<input id="adresseA"></label>
+<label>Name des Freelancers<input id="nomB" placeholder="Jonas Becker"></label>
+<label>Adresse des Freelancers (optional)<input id="adresseB"></label>
+<label>Datum des Vertrags<input id="dateSignature" type="date"></label>
+<label>Ort der Unterzeichnung (optional)<input id="lieu" placeholder="Hamburg"></label>
+<label>Projekthonorar (Zahl)<input id="fee" type="number" min="1" step="any" placeholder="2400"></label>
+<label>Währung<input id="dev" value="€" maxlength="4"></label>
+<label>Anzahlung vor Arbeitsbeginn (optional)<input id="dep" type="number" min="0" step="any" placeholder="720"></label>
+<label>Liefertermin<input id="livraisonD" type="date"></label>
+<label>Enthaltene Korrekturschleifen (optional)<input id="revisions" type="number" min="0" step="1" placeholder="2"></label>
+</div>
+<label style="margin-top:10px">Projekt und Leistungen<textarea id="objet" placeholder="ein Logo in Farbe und Schwarzweiß, geliefert als SVG und PNG, dazu ein einseitiger Markenleitfaden"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drucken / als PDF speichern</button><button id="copy">Text kopieren</button> <span id="msg"></span></p>
+<p id="paytxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Leistungen als Dateien beschreiben, nicht als Aufwand</h2>
+<p>„Webdesign“ kann zehn Seiten oder zehn Stunden bedeuten. „Entwürfe der Startseite und der Kontaktseite als Figma-Dateien“ lässt sich am Liefertermin prüfen. Die Klausel Projekt druckt genau Ihren Text: nennen Sie Dateien, Formate und Anzahl.</p>
+<h2>Die Anzahlung</h2>
+<p>Eine Anzahlung vor Arbeitsbeginn schützt den Freelancer, falls der Kunde abspringt, und die Klausel sagt, dass sie vom Gesamthonorar abgezogen wird, niemand zahlt doppelt. Ein Viertel bis die Hälfte des Honorars ist üblich. Das Feld oben zeigt Anteil und Restbetrag. Die Klausel erscheint nur, wenn Sie eine Anzahlung eintragen.</p>
+<h2>Korrekturschleifen und Eigentum</h2>
+<p>Unbegrenzte Änderungen machen aus einem Festpreis unbezahlte Arbeit: tragen Sie eine Zahl ein, weitere Änderungen werden gesondert angeboten. Die Klausel Eigentum überträgt die fertigen Leistungen erst nach vollständiger Zahlung, der einfachste Hebel für die letzte Rechnung.</p>
+<h2>In Deutschland</h2>
+<p>Die Klausel zur Selbstständigkeit schützt nicht vor Scheinselbstständigkeit: entscheidend ist, ob Sie weisungsgebunden und in den Betrieb des Kunden eingegliedert arbeiten. Bei langen oder exklusiven Aufträgen klärt das Statusfeststellungsverfahren der Deutschen Rentenversicherung den Status verbindlich. Als Kleinunternehmer (§ 19 UStG) weisen Sie keine Umsatzsteuer aus und vermerken das auf der Rechnung.</p>
+
+<div class="app">
+<strong>Sie unterschreiben mit dem Kunden vor Ort?</strong> Die Android-App <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dfreelance-contract-de">Contract Maker 2027</a> enthält genau diesen Freelancer-Vertrag mit denselben Klauseln auf Deutsch, dazu 7 weitere Vorlagen (Kaufvertrag, Darlehen, Dienstleistungsvertrag, Geheimhaltung, WG-Vereinbarung, Babysitting oder Tierbetreuung, Vermietung von Gegenständen). Beide unterschreiben mit dem Finger auf dem Display, und das PDF wird geteilt. Ohne Konto, die Daten bleiben auf dem Handy. Mit Werbung, ein einzelner Export oder Pro für unbegrenzte PDFs. Ebenfalls kostenlos auf dieser Seite: <a href="../../nda/de/">Geheimhaltungsvereinbarung</a>, <a href="../../de/">privater Kaufvertrag</a>, <a href="../../loan/de/">Darlehensvertrag</a>.
+</div>
+<p class="note">Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.</p>
+<p class="note">Andere Sprachen: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a></p>
+</main>
+<script>
+const D={"C": [["Projekt", "{nomB} liefert {nomA}: {objet}, bis spätestens {livraison}."], ["Honorar", "Das Gesamthonorar beträgt {prix}."], ["Anzahlung", "Eine Anzahlung von {acompte} wird vor Arbeitsbeginn geleistet und vom Gesamthonorar abgezogen.", "acompte"], ["Korrekturen", "Das Honorar umfasst {revisions} Korrekturschleifen. Weitere Änderungen werden separat berechnet.", "revisions"], ["Eigentum", "Das Eigentum an den finalen Lieferobjekten geht auf {nomA} über, sobald das Gesamthonorar vollständig bezahlt ist."], ["Selbständiger Auftragnehmer", "{nomB} arbeitet als selbständiger Auftragnehmer und nicht als Angestellter von {nomA}."], ["Vollständige Vereinbarung", "Dieses Dokument ist die vollständige Vereinbarung zwischen {nomA} und {nomB}. Änderungen bedürfen der Schriftform und der Unterschrift beider Parteien."], ["Unterschriften", "Unterzeichnet am {dateSignature}{lieuTexte}, in zwei Ausfertigungen, je eine für jede Partei."]], "titre": "Freiberuflicher Vertrag", "A": "Auftraggeber", "Bn": "Freiberufler", "entre": "Zwischen", "et": "und", "em": "in", "ment": "Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.", "miss": {"nomA": "Kunde", "nomB": "Freelancer", "objet": "Leistungen", "prix": "Honorar", "livraison": "Liefertermin", "dateSignature": "Datum"}, "loc": "de-DE", "need": "Bitte zuerst die Pflichtfelder ausfüllen.", "ok": "Kopiert.", "pay": {"lab": "Zahlung:", "ask": "Honorar eingeben.", "bad": "Die Anzahlung ist gleich hoch oder höher als das Honorar: senken Sie sie, oder lassen Sie das Feld leer, wenn alles im Voraus bezahlt wird.", "dep": "Anzahlung {d} ({p} % des Honorars) vor Arbeitsbeginn, offen bleiben {b}. Das Eigentum geht nach der Zahlung auf den Kunden über.", "none": "keine Anzahlung, die vollen {f} sind offen. Das Eigentum geht nach der Zahlung auf den Kunden über."}, "pre": false};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.pre?d+" "+s:s+" "+d};
+function pay(fee,dep){if(!(fee>0))return null;const X=dep>0?dep:0;return {pct:(Math.round(X/fee*1000)/10).toLocaleString(D.loc),balance:Math.round((fee-X)*100)/100,bad:X>=fee}}
+const Y=D.pay;
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim());v.objet=v.objet.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("fee").value>0?money($("fee").value,d):"";v.acompte=+$("dep").value>0?money($("dep").value,d):"";
+ const r=parseInt($("revisions").value,10);v.revisions=r>0?String(r):"";v.livraison=fd($("livraisonD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const P=pay(+$("fee").value,+$("dep").value),d=$("dev").value.trim(),L="<strong>"+Y.lab+"</strong> ";
+ $("paytxt").innerHTML=!P?L+Y.ask:P.bad?L+'<span class="miss">'+Y.bad+"</span>":(+$("dep").value>0?L+Y.dep.replace("{d}",money($("dep").value,d)).replace("{p}",P.pct).replace("{b}",money(P.balance,d)):L+Y.none.replace("{f}",money($("fee").value,d)))}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(+$("fee").value>0)||!$("livraisonD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
