@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privater Darlehensvertrag (kostenlose Vorlage mit Ratenplan)</title>
+<meta name="description" content="Kostenlose Vorlage für einen zinslosen Darlehensvertrag unter Familie oder Freunden, mit Prüfung, ob die Monatsraten vor dem Rückzahlungstermin enden. Ausfüllen, ausdrucken, unterschreiben. Läuft im Browser, nichts wird gesendet.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Kostenloses Tool · läuft im Browser · nichts wird gesendet oder gespeichert</p>
+<h1>Sie leihen <em>Familie oder Freunden</em> Geld? Halten Sie es schriftlich fest.</h1>
+<p>Die meisten Darlehen unter Verwandten scheitern an einer einzigen Frage: „Bis wann sollte ich dir das zurückzahlen?“. Ein einseitiger Vertrag beantwortet sie, bevor sie gestellt wird. Füllen Sie die Felder aus: der Vertrag aktualisiert sich beim Tippen, und die Ratenprüfung zeigt, ob die Monatsraten vor dem vereinbarten Termin enden. Zweimal ausdrucken, beide unterschreiben, jeder behält ein Exemplar.</p>
+
+<section class="card">
+<div class="grid">
+<label>Name des Darlehensgebers<input id="nomA" placeholder="Anna Schmidt"></label>
+<label>Adresse des Darlehensgebers (optional)<input id="adresseA"></label>
+<label>Name des Darlehensnehmers<input id="nomB" placeholder="Lukas Schmidt"></label>
+<label>Adresse des Darlehensnehmers (optional)<input id="adresseB"></label>
+<label>Datum des Vertrags<input id="dateSignature" type="date"></label>
+<label>Ort der Unterzeichnung (optional)<input id="lieu" placeholder="Hamburg"></label>
+<label>Darlehensbetrag (Zahl)<input id="montant" type="number" min="1" step="any" placeholder="3000"></label>
+<label>Währungszeichen<input id="dev" value="€" maxlength="4"></label>
+<label>Rückzahlungstermin<input id="echeanceD" type="date"></label>
+<label>Monatsrate (optional)<input id="mens" type="number" min="0" step="any" placeholder="250"></label>
+</div>
+<p style="margin-top:12px"><button id="print">Drucken / als PDF speichern</button><button id="copy">Text kopieren</button> <span id="msg"></span></p>
+</section>
+
+<section class="card" id="planbox">
+<strong>Ratenprüfung</strong>
+<p id="plantxt"></p>
+<table class="plan" id="plan"></table>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Warum keine Zinsklausel?</h2>
+<p>Diese Vorlage gilt für ein zinsloses Darlehen, wie bei den meisten Darlehen in der Familie. Bei größeren zinslosen Darlehen kann das Finanzamt den Zinsvorteil als Schenkung werten, und vereinbarte Zinsen sind für den Darlehensgeber Kapitalerträge. Ein schriftlicher Vertrag mit festem Rückzahlungstermin hilft zu zeigen, dass es ein Darlehen und keine Schenkung ist. Bei hohen Beträgen vorher die aktuellen Regeln prüfen.</p>
+<h2>Raten und Rückzahlungstermin</h2>
+<p>Die Rückzahlungsklausel setzt einen festen Termin. Die Klausel Raten erscheint nur, wenn Sie eine Monatsrate eintragen. Tragen Sie beides ein, muss es zusammenpassen: 3.000 € bei 250 € im Monat sind 12 Zahlungen, der Termin muss also mindestens 12 Monate nach der ersten liegen. Die Prüfung oben rechnet das aus, mit der ersten Rate einen Monat nach Vertragsdatum.</p>
+<h2>Vorzeitig zurückzahlen</h2>
+<p>Die Klausel zur vorzeitigen Rückzahlung erlaubt dem Darlehensnehmer, alles oder einen Teil früher zurückzuzahlen, ohne Mehrkosten. Bewahren Sie einen Nachweis jeder Zahlung auf: eine Überweisung mit Verwendungszweck ist besser als Bargeld.</p>
+
+<div class="app">
+<strong>Sie unterschreiben am Küchentisch?</strong> Die Android-App <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dloan-agreement-de">Contract Maker 2027</a> enthält genau diesen Darlehensvertrag mit denselben Klauseln auf Deutsch, dazu 7 weitere Vorlagen (Kaufvertrag, Dienstleistungsvertrag, Freelancer-Vertrag, Geheimhaltungsvereinbarung, WG-Vereinbarung, Babysitting oder Tierbetreuung, Vermietung von Gegenständen). Beide unterschreiben mit dem Finger auf dem Display, und das PDF wird geteilt. Ohne Konto, die Daten bleiben auf dem Handy. Mit Werbung, ein einzelner Export oder Pro für unbegrenzte PDFs. Ebenfalls kostenlos auf dieser Seite: der <a href="../../de/">private Kaufvertrag</a>.
+</div>
+<p class="note">Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.</p>
+<p class="note">Andere Sprachen: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a></p>
+</main>
+<script>
+const D={"C": [["Darlehen", "{nomA} gewährt {nomB} ein Darlehen von {prix}; {nomB} bestätigt den Erhalt."], ["Rückzahlung", "{nomB} verpflichtet sich, den Gesamtbetrag spätestens bis {echeance} zurückzuzahlen."], ["Raten", "Die Rückzahlung erfolgt in monatlichen Raten von {mensualite}.", "mensualite"], ["Vorzeitige Rückzahlung", "{nomB} kann den Betrag ganz oder teilweise vorzeitig zurückzahlen, ohne zusätzliche Kosten."], ["Vollständige Vereinbarung", "Dieses Dokument ist die vollständige Vereinbarung zwischen {nomA} und {nomB}. Änderungen bedürfen der Schriftform und der Unterschrift beider Parteien."], ["Unterschriften", "Unterzeichnet am {dateSignature}{lieuTexte}, in zwei Ausfertigungen, je eine für jede Partei."]], "titre": "Privater Darlehensvertrag", "A": "Darlehensgeber", "Bn": "Darlehensnehmer", "entre": "Zwischen", "et": "und", "em": "in", "ment": "Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.", "miss": {"nomA": "Darlehensgeber", "nomB": "Darlehensnehmer", "prix": "Betrag", "echeance": "Rückzahlungstermin", "dateSignature": "Datum"}, "loc": "de-DE", "need": "Bitte zuerst die Pflichtfelder ausfüllen.", "ok": "Kopiert.", "pl": {"box": "Ratenprüfung", "ask": "Betrag, Monatsrate und Vertragsdatum eingeben.", "th": ["Nr.", "Fällig", "Rate", "Rest danach"], "one": "Zahlung", "many": "Zahlungen", "of": "zu", "lastone": "und eine letzte zu", "due": "Letzte Zahlung am", "fits": "Endet vor dem Rückzahlungstermin.", "late1": "Endet nach dem Rückzahlungstermin: Rate auf mindestens", "late2": "erhöhen oder den Termin verschieben."}, "after": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.after?s+" "+d:d+" "+s};
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu"].forEach(k=>v[k]=$(k).value.trim());
+ const d=$("dev").value.trim();v.prix=$("montant").value?money($("montant").value,d):"";v.mensualite=+$("mens").value>0?money($("mens").value,d):"";
+ v.echeance=fd($("echeanceD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function addM(d,m){const x=new Date(d);const day=x.getDate();x.setMonth(x.getMonth()+m);if(x.getDate()!==day)x.setDate(0);return x}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(addM(a,m)>b)m--;return m}
+const P=D.pl;
+function plan(){const A=+$("montant").value,M=+$("mens").value,s=$("dateSignature").value,e=$("echeanceD").value,d=$("dev").value.trim();
+ const t=$("plan");t.innerHTML="";if(!(A>0&&M>0&&s)){$("plantxt").textContent=P.ask;return}
+ const n=Math.ceil(A/M-1e-9),last=Math.round((A-M*(n-1))*100)/100,start=new Date(s+"T12:00:00"),end=addM(start,n);
+ let h="<tr>"+P.th.map(x=>"<th>"+x+"</th>").join("")+"</tr>",left=A;
+ for(let i=1;i<=n;i++){const p=i<n?M:last;left=Math.round((left-p)*100)/100;if(n<=36||i<=3||i>n-3)h+=`<tr><td>${i}</td><td>${fd(addM(start,i).toISOString().slice(0,10))}</td><td>${money(p,d)}</td><td>${money(left,d)}</td></tr>`;else if(i===4)h+="<tr><td colspan=4>...</td></tr>"}
+ t.innerHTML=h;let msg=`${n} ${n>1?P.many:P.one}: ${n>1?(n-1)+" "+P.of+" "+money(M,d)+" "+P.lastone+" "+money(last,d):money(last,d)}. ${P.due} ${fd(end.toISOString().slice(0,10))}.`;
+ if(e){const E=new Date(e+"T12:00:00");msg+=end<=E?' <span class="ok">'+P.fits+'</span>':' <span class="miss">'+P.late1+" "+money(Math.ceil(A/Math.max(1,monthsBetween(start,E))*100)/100,d)+" "+P.late2+"</span>"}
+ $("plantxt").innerHTML=msg}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",D.A,V)+" "+esc(D.et)+" "+party("nomB","adresseB",D.Bn,V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;plan()}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("montant").value||!$("echeanceD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
