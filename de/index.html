@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Einfacher privater Kaufvertrag (kostenloser Generator zum Ausdrucken)</title>
+<meta name="description" content="Kostenloser Generator für einen privaten Kaufvertrag für Auto, Motorrad, Fahrrad, Handy oder Möbel. Verkäufer, Käufer, Gegenstand und Preis eintragen, ausdrucken und unterschreiben. Läuft im Browser, nichts wird gesendet.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Kostenloses Tool · läuft im Browser · nichts wird gesendet oder gespeichert</p>
+<h1>Ein privater <em>Kaufvertrag</em> in zwei Minuten, fertig zum Ausdrucken und Unterschreiben</h1>
+<p>Sie verkaufen ein gebrauchtes Auto, ein Motorrad, ein Fahrrad, ein Handy oder ein Sofa an eine Privatperson? Ein kurzer Vertrag hält fest, wer was an wen verkauft, zu welchem Preis, an welchem Datum, und dass der Käufer den Gegenstand vor der Zahlung gesehen hat. Füllen Sie die Felder aus: das Dokument aktualisiert sich beim Tippen. Zweimal ausdrucken, beide unterschreiben, jeder behält ein Exemplar.</p>
+
+<section class="card">
+<div class="grid">
+<label>Name des Verkäufers<input id="nomA" placeholder="Anna Schmidt"></label>
+<label>Adresse des Verkäufers (optional)<input id="adresseA" placeholder="Lindenstraße 12, 50674 Köln"></label>
+<label>Name des Käufers<input id="nomB" placeholder="Jonas Weber"></label>
+<label>Adresse des Käufers (optional)<input id="adresseB" placeholder=""></label>
+<label>Datum des Vertrags<input id="dateSignature" type="date"></label>
+<label>Ort der Unterzeichnung (optional)<input id="lieu" placeholder="Köln"></label>
+<label>Kaufpreis<input id="prix" placeholder="4.500 €"></label>
+</div>
+<label style="margin-top:10px">Verkaufter Gegenstand (Beschreibung, Seriennummer)<textarea id="objet" placeholder="VW Golf VII 1.2 TSI 2016, silber, Kennzeichen K-AB 1234, FIN WVWZZZAUZGW000000, 98.400 km, 2 Schlüssel"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drucken / als PDF speichern</button><button id="copy">Text kopieren</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Was in die Beschreibung gehört</h2>
+<p><strong>Auto, Motorrad:</strong> Marke, Modell, Baujahr, Farbe, Kennzeichen, Fahrzeug-Identifizierungsnummer (FIN), Kilometerstand und Anzahl der Schlüssel. <strong>Fahrrad:</strong> Marke, Modell, Rahmennummer. <strong>Handy, Laptop, Kamera:</strong> Modell und IMEI oder Seriennummer. <strong>Möbel, Werkzeug:</strong> was es ist und bekannte Mängel. Je genauer die Beschreibung, desto weniger Raum für Streit danach.</p>
+<h2>„Wie besichtigt“ und „frei von Rechten Dritter“</h2>
+<p>Die Klausel Zustand besagt, dass der Käufer den Gegenstand geprüft hat und ihn im aktuellen Zustand übernimmt. Die Klausel Eigentum lässt den Verkäufer bestätigen, dass der Gegenstand ihm gehört und weder Kredit noch Pfand darauf lastet. Beim Fahrzeug ersetzt dieser Vertrag weder die Übergabe von Zulassungsbescheinigung Teil I und II noch die Ummeldung bei der Zulassungsstelle. Ein Gewährleistungsausschluss steht nicht in dieser Vorlage: wer ihn möchte, braucht eine eigene Klausel.</p>
+<h2>Bar bezahlt, am selben Tag</h2>
+<p>Diese Vorlage gilt für einen Verkauf, der am Datum des Vertrags vollständig bezahlt wird. Zahlt der Käufer in Raten, ist das ein Darlehen zwischen Ihnen, und ein eigener Vertrag mit Rückzahlungsterminen ist klarer (die App enthält die Vorlage für ein privates Darlehen).</p>
+
+<div class="app">
+<strong>Sie machen das bei der Übergabe auf dem Handy?</strong> Die Android-App <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=de&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dbill-of-sale-de">Contract Maker 2027</a> enthält genau diesen Kaufvertrag mit denselben Klauseln auf Deutsch, dazu 7 weitere Vorlagen (Dienstleistungsvertrag, Freelancer-Vertrag, Geheimhaltungsvereinbarung, Darlehen, WG-Vereinbarung, Babysitting oder Tierbetreuung, Vermietung von Gegenständen). Beide Parteien unterschreiben mit dem Finger auf dem Display, und Sie teilen das PDF. Ohne Konto, die Daten bleiben auf dem Handy. Mit Werbung, ein einzelner Export oder Pro für unbegrenzte PDFs.
+</div>
+<p class="note">Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.</p>
+<p class="note">Andere Sprachen: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a></p>
+</main>
+<script>
+const D={"C": [["Kauf", "{nomA} verkauft {nomB} folgenden Gegenstand: {objet}."], ["Preis", "Der Preis beträgt {prix}, vollständig zu zahlen am Datum dieses Vertrags."], ["Zustand", "Der Gegenstand wird im besichtigten Zustand verkauft, den {nomB} geprüft hat."], ["Eigentum", "{nomA} bestätigt, Eigentümer des Gegenstands zu sein und dass er frei von Belastungen ist."], ["Vollständige Vereinbarung", "Dieses Dokument ist die vollständige Vereinbarung zwischen {nomA} und {nomB}. Änderungen bedürfen der Schriftform und der Unterschrift beider Parteien."], ["Unterschriften", "Unterzeichnet am {dateSignature}{lieuTexte}, in zwei Ausfertigungen, je eine für jede Partei."]], "titre": "Kaufvertrag", "A": "Verkäufer", "Bn": "Käufer", "entre": "Zwischen", "et": "und", "em": "in", "ment": "Nur zur Information. Keine Rechtsberatung. Die Gesetze variieren je nach Land: Holen Sie für wichtige Verträge Rat bei einem qualifizierten Fachmann ein.", "miss": {"nomA": "Verkäufer", "nomB": "Käufer", "objet": "Gegenstand", "prix": "Preis", "dateSignature": "Datum"}, "loc": "de-DE", "need": "Bitte zuerst die Pflichtfelder ausfüllen.", "ok": "Kopiert."};
+
+const $=id=>document.getElementById(id);
+const F=["nomA","adresseA","nomB","adresseB","dateSignature","lieu","prix","objet"];
+const REQ=["nomA","nomB","dateSignature","prix","objet"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+function fmtDate(v){if(!v)return"";const d=new Date(v+"T12:00:00");return d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"})}
+function vals(){const v={};F.forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fmtDate(v.dateSignature);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+let V;
+function render(){V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+D.entre+" "+party("nomA","adresseA",D.A)+" "+D.et+" "+party("nomB","adresseB",D.Bn)+"</p>";
+D.C.forEach(c=>{h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+h+='<div class="sig"><div>'+D.A+": "+(V.nomA?esc(V.nomA):"")+"</div><div>"+D.Bn+": "+(V.nomB?esc(V.nomB):"")+"</div></div>";
+h+='<p class="note">'+esc(D.ment)+"</p>";
+$("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{const miss=REQ.filter(k=>!$(k).value.trim());if(miss.length){$("msg").textContent=D.need;return}
+navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>

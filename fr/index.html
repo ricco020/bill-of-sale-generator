@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contrat de vente entre particuliers simple (générateur gratuit, à imprimer)</title>
+<meta name="description" content="Générateur gratuit de contrat de vente entre particuliers pour une voiture, une moto, un vélo, un téléphone ou un meuble. Remplissez vendeur, acheteur, bien et prix, imprimez et signez. Tout se passe dans le navigateur, rien n’est envoyé.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Outil gratuit · fonctionne dans le navigateur · rien n’est envoyé ni enregistré</p>
+<h1>Un <em>contrat de vente</em> entre particuliers en deux minutes, prêt à imprimer et signer</h1>
+<p>Vous vendez une voiture d’occasion, une moto, un vélo, un téléphone ou un canapé à un particulier ? Un contrat court indique qui vend quoi à qui, à quel prix, à quelle date, et que l’acheteur a vu le bien avant de payer. Remplissez les champs : le document se met à jour pendant la saisie. Imprimez-le en deux exemplaires, signez tous les deux, chacun garde le sien.</p>
+
+<section class="card">
+<div class="grid">
+<label>Nom du vendeur<input id="nomA" placeholder="Claire Martin"></label>
+<label>Adresse du vendeur (facultatif)<input id="adresseA" placeholder="12 rue des Lilas, 69003 Lyon"></label>
+<label>Nom de l’acheteur<input id="nomB" placeholder="Paul Bernard"></label>
+<label>Adresse de l’acheteur (facultatif)<input id="adresseB" placeholder=""></label>
+<label>Date du contrat<input id="dateSignature" type="date"></label>
+<label>Lieu de signature (facultatif)<input id="lieu" placeholder="Lyon"></label>
+<label>Prix de vente<input id="prix" placeholder="4 500 €"></label>
+</div>
+<label style="margin-top:10px">Bien vendu (description, numéro de série)<textarea id="objet" placeholder="Renault Clio IV 1.2 2016, grise, immatriculation AB-123-CD, VIN VF15R000000000000, 98 400 km, 2 clés"></textarea></label>
+<p style="margin-top:12px"><button id="print">Imprimer / enregistrer en PDF</button><button id="copy">Copier le texte</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Que mettre dans la description du bien</h2>
+<p><strong>Voiture, moto :</strong> marque, modèle, année, couleur, immatriculation, numéro VIN (repère E de la carte grise), kilométrage et nombre de clés. <strong>Vélo :</strong> marque, modèle, numéro de cadre ou marquage Bicycode. <strong>Téléphone, ordinateur, appareil photo :</strong> modèle et IMEI ou numéro de série. <strong>Meuble, outil :</strong> ce que c’est et tout défaut connu. Plus la description est précise, moins il y a de place pour un litige ensuite.</p>
+<h2>« En l’état » et « libre de toute dette »</h2>
+<p>La clause État indique que l’acheteur a examiné le bien et le prend dans son état actuel. La clause Propriété fait confirmer au vendeur que le bien lui appartient et qu’aucun crédit ni gage ne pèse dessus. Pour un véhicule en France, ce contrat ne remplace ni le certificat de cession Cerfa 15776, ni la déclaration de cession sur le site de l’ANTS, ni le certificat de non-gage : il consigne l’accord entre vous.</p>
+<h2>Payé comptant, le jour même</h2>
+<p>Ce modèle est rédigé pour une vente payée en totalité à la date du contrat. Si l’acheteur paie en plusieurs fois, c’est un prêt entre vous et un contrat séparé avec des dates de remboursement est plus clair (l’app contient le modèle de prêt entre particuliers).</p>
+
+<div class="app">
+<strong>Vous le faites sur votre téléphone au moment de la remise ?</strong> L’app Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=fr&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dbill-of-sale-fr">Contract Maker 2027</a> contient ce même contrat de vente avec les mêmes clauses en français, et 7 autres modèles (prestation de services, contrat freelance, accord de confidentialité, prêt, colocation, garde d’enfant ou d’animal, location d’objet). Les deux parties signent du doigt sur l’écran et vous partagez le PDF. Sans compte, les données restent sur le téléphone. Avec publicité, un export à l’unité ou Pro pour des PDF illimités.
+</div>
+<p class="note">Modèle à titre informatif uniquement. Pas un conseil juridique. Les lois varient selon les pays : consultez un professionnel qualifié pour les contrats importants.</p>
+<p class="note">Autres langues: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../de/" hreflang="de">Deutsch</a></p>
+</main>
+<script>
+const D={"C": [["Vente", "{nomA} vend à {nomB} le bien suivant : {objet}."], ["Prix", "Le prix est de {prix}, payé en totalité à la date du présent contrat."], ["État", "Le bien est vendu en l'état, dans sa condition actuelle, que {nomB} a vérifiée."], ["Propriété", "{nomA} confirme être propriétaire du bien et qu'il est libre de toute dette ou réclamation."], ["Accord complet", "Ce document constitue l'accord complet entre {nomA} et {nomB} sur son objet. Toute modification doit être faite par écrit et signée par les deux parties."], ["Signatures", "Signé le {dateSignature}{lieuTexte}, en deux exemplaires, un pour chaque partie."]], "titre": "Contrat de vente", "A": "Vendeur", "Bn": "Acheteur", "entre": "Entre", "et": "et", "em": "à", "ment": "Modèle à titre informatif uniquement. Pas un conseil juridique. Les lois varient selon les pays : consultez un professionnel qualifié pour les contrats importants.", "miss": {"nomA": "vendeur", "nomB": "acheteur", "objet": "bien", "prix": "prix", "dateSignature": "date"}, "loc": "fr-FR", "need": "Remplissez d’abord les champs obligatoires.", "ok": "Copié."};
+
+const $=id=>document.getElementById(id);
+const F=["nomA","adresseA","nomB","adresseB","dateSignature","lieu","prix","objet"];
+const REQ=["nomA","nomB","dateSignature","prix","objet"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+function fmtDate(v){if(!v)return"";const d=new Date(v+"T12:00:00");return d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"})}
+function vals(){const v={};F.forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fmtDate(v.dateSignature);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+let V;
+function render(){V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+D.entre+" "+party("nomA","adresseA",D.A)+" "+D.et+" "+party("nomB","adresseB",D.Bn)+"</p>";
+D.C.forEach(c=>{h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+h+='<div class="sig"><div>'+D.A+": "+(V.nomA?esc(V.nomA):"")+"</div><div>"+D.Bn+": "+(V.nomB?esc(V.nomB):"")+"</div></div>";
+h+='<p class="note">'+esc(D.ment)+"</p>";
+$("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{const miss=REQ.filter(k=>!$(k).value.trim());if(miss.length){$("msg").textContent=D.need;return}
+navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
