@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borç sözleşmesi örneği (ücretsiz, taksit planı kontrolüyle)</title>
+<meta name="description" content="Aile veya arkadaşlar arasında para borç verme sözleşmesi için ücretsiz örnek, aylık taksitlerin geri ödeme tarihinden önce bitip bitmediğini kontrol eder. Doldurun, yazdırın, imzalayın. Tarayıcıda çalışır, hiçbir veri gönderilmez.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/loan/tr/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/loan/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/loan/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/loan/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/loan/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/loan/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/loan/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/loan/id/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/bill-of-sale-generator/loan/pl/">
+<link rel="alternate" hreflang="tr" href="https://ricco020.github.io/bill-of-sale-generator/loan/tr/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/loan/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Ücretsiz araç · tarayıcıda çalışır · hiçbir veri gönderilmez veya saklanmaz</p>
+<h1><em>Aileye veya bir arkadaşa</em> borç mu veriyorsunuz? Kâğıda dökün.</h1>
+<p>Aile içindeki borçların çoğu tek bir soru yüzünden sorun olur: “Bunu aslında ne zaman geri ödemem gerekiyor?”. Tek sayfalık bir sözleşme bu soruyu sorulmadan cevaplar. Aşağıdaki alanları doldurun: sözleşme siz yazarken güncellenir ve taksit kontrolü aylık ödemelerin kararlaştırılan tarihten önce bitip bitmediğini gösterir. İki nüsha yazdırın, iki taraf da imzalasın, her biri birini saklasın.</p>
+
+<section class="card">
+<div class="grid">
+<label>Borç verenin adı soyadı<input id="nomA" placeholder="Ayşe Yılmaz"></label>
+<label>Borç verenin adresi (isteğe bağlı)<input id="adresseA"></label>
+<label>Borç alanın adı soyadı<input id="nomB" placeholder="Mehmet Demir"></label>
+<label>Borç alanın adresi (isteğe bağlı)<input id="adresseB"></label>
+<label>Sözleşme tarihi<input id="dateSignature" type="date"></label>
+<label>İmza yeri (isteğe bağlı)<input id="lieu" placeholder="İzmir"></label>
+<label>Borç tutarı (rakamla)<input id="montant" type="number" min="1" step="any" placeholder="60000"></label>
+<label>Para birimi simgesi<input id="dev" value="TL" maxlength="4"></label>
+<label>Geri ödeme tarihi<input id="echeanceD" type="date"></label>
+<label>Aylık taksit (isteğe bağlı)<input id="mens" type="number" min="0" step="any" placeholder="5000"></label>
+</div>
+<p style="margin-top:12px"><button id="print">Yazdır / PDF olarak kaydet</button><button id="copy">Metni kopyala</button> <span id="msg"></span></p>
+</section>
+
+<section class="card" id="planbox">
+<strong>Taksit kontrolü</strong>
+<p id="plantxt"></p>
+<table class="plan" id="plan"></table>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Faiz ne olacak?</h2>
+<p>Bu örnekte faiz maddesi yoktur. Türk Borçlar Kanunu (madde 387), ticari olmayan tüketim ödüncü sözleşmelerinde faizin ancak sözleşmede öngörülmüşse istenebileceğini söyler. Aile içindeki borçların çoğunda olduğu gibi faizsiz bir borçsa bunu yazmanız gerekmez, yine de imzadan önce Borç maddesinin altına elle “Bu borç faizsizdir” diye not düşmek ileride yanlış anlamayı önler.</p>
+<h2>Neden yazılı ve imzalı?</h2>
+<p>Hukuk Muhakemeleri Kanunu (madde 200), her yıl güncellenen bir tutarı aşan hukuki işlemlerin senetle ispat edilmesini ister. İki tarafın imzaladığı bu sözleşme böyle bir belgedir. Parayı açıklamalı banka havalesiyle göndermek (örneğin “borç, sözleşme tarihi”) ödemenin yapıldığını da kanıtlar.</p>
+<h2>Taksitler ve geri ödeme tarihi</h2>
+<p>Geri ödeme maddesi son tarihi belirler. Taksit maddesi yalnızca aylık bir tutar girerseniz görünür. İkisini de doldurursanız birbirini tutmalıdır: 60.000 TL, ayda 5.000 TL ile 12 taksit eder, bu yüzden son tarih ilk taksitten en az 12 ay sonra olmalıdır. Yukarıdaki kontrol bunu, ilk taksiti sözleşme tarihinden bir ay sonra sayarak hesaplar. Her ödemenin dekontunu saklayın.</p>
+
+<div class="app">
+<strong>Mutfak masasında mı imzalıyorsunuz?</strong> Android uygulaması <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=tr&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dloan-agreement-tr">Contract Maker 2027</a>, aynı borç sözleşmesini aynı maddelerle Türkçe olarak ve 7 başka örnekle (kişiler arası satış, hizmet, serbest çalışma, gizlilik, ev arkadaşlığı, çocuk veya evcil hayvan bakımı, eşya kiralama) içerir. İki taraf da ekranda parmağıyla imzalar, PDF paylaşılır. Hesap gerekmez, veriler telefonda kalır. Reklamlı, tek seferlik dışa aktarma veya sınırsız PDF için Pro.
+</div>
+<p class="note">Yalnızca bilgilendirme amaçlı şablon. Hukuki tavsiye değildir. Yasalar ülkeye göre değişir: önemli sözleşmeler için nitelikli bir profesyonele danışın.</p>
+<p class="note">Diğer diller: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../id/" hreflang="id">Bahasa Indonesia</a> · <a href="../pl/" hreflang="pl">Polski</a></p>
+</main>
+<script>
+const D={"C": [["Borç", "{nomA}, {nomB} kişisine {prix} borç verir; {nomB} parayı aldığını kabul eder."], ["Geri ödeme", "{nomB}, toplam tutarı en geç {echeance} tarihinde geri ödemeyi kabul eder."], ["Taksitler", "Geri ödeme, {mensualite} tutarında aylık taksitler halinde yapılır.", "mensualite"], ["Erken geri ödeme", "{nomB}, ek ücret ödemeksizin tutarın tamamını veya bir kısmını erken geri ödeyebilir."], ["Tam sözleşme", "Bu belge, {nomA} ve {nomB} arasındaki konuya ilişkin tam sözleşmedir. Her türlü değişiklik yazılı olarak yapılmalı ve her iki tarafça imzalanmalıdır."], ["İmzalar", "{dateSignature}{lieuTexte} tarihinde imzalanmıştır, iki nüsha halinde, her taraf için birer adet."]], "titre": "Kişisel Borç Sözleşmesi", "A": "Borç veren", "Bn": "Borç alan", "entre": "Taraflar", "et": "ve", "em": "-", "ment": "Yalnızca bilgilendirme amaçlı şablon. Hukuki tavsiye değildir. Yasalar ülkeye göre değişir: önemli sözleşmeler için nitelikli bir profesyonele danışın.", "miss": {"nomA": "borç veren", "nomB": "borç alan", "prix": "tutar", "echeance": "geri ödeme tarihi", "dateSignature": "tarih"}, "loc": "tr-TR", "need": "Önce zorunlu alanları doldurun.", "ok": "Kopyalandı.", "pl": {"box": "Taksit kontrolü", "ask": "Borç tutarını, aylık taksiti ve sözleşme tarihini girin.", "th": ["No", "Vade", "Taksit", "Kalan"], "one": "taksit", "many": "taksit", "of": "×", "lastone": "ve son taksit", "due": "Son taksit:", "fits": "Ödeme, geri ödeme tarihinden önce biter.", "late1": "Ödeme, geri ödeme tarihinden sonra biter: taksiti en az şu tutara çıkarın:", "late2": "ya da tarihi ileri alın."}, "after": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.after?s+" "+d:d+" "+s};
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu"].forEach(k=>v[k]=$(k).value.trim());
+ const d=$("dev").value.trim();v.prix=$("montant").value?money($("montant").value,d):"";v.mensualite=+$("mens").value>0?money($("mens").value,d):"";
+ v.echeance=fd($("echeanceD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function addM(d,m){const x=new Date(d);const day=x.getDate();x.setMonth(x.getMonth()+m);if(x.getDate()!==day)x.setDate(0);return x}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(addM(a,m)>b)m--;return m}
+const P=D.pl;
+function plan(){const A=+$("montant").value,M=+$("mens").value,s=$("dateSignature").value,e=$("echeanceD").value,d=$("dev").value.trim();
+ const t=$("plan");t.innerHTML="";if(!(A>0&&M>0&&s)){$("plantxt").textContent=P.ask;return}
+ const n=Math.ceil(A/M-1e-9),last=Math.round((A-M*(n-1))*100)/100,start=new Date(s+"T12:00:00"),end=addM(start,n);
+ let h="<tr>"+P.th.map(x=>"<th>"+x+"</th>").join("")+"</tr>",left=A;
+ for(let i=1;i<=n;i++){const p=i<n?M:last;left=Math.round((left-p)*100)/100;if(n<=36||i<=3||i>n-3)h+=`<tr><td>${i}</td><td>${fd(addM(start,i).toISOString().slice(0,10))}</td><td>${money(p,d)}</td><td>${money(left,d)}</td></tr>`;else if(i===4)h+="<tr><td colspan=4>...</td></tr>"}
+ t.innerHTML=h;let msg=`${n} ${n>1?P.many:P.one}: ${n>1?(n-1)+" "+P.of+" "+money(M,d)+" "+P.lastone+" "+money(last,d):money(last,d)}. ${P.due} ${fd(end.toISOString().slice(0,10))}.`;
+ if(e){const E=new Date(e+"T12:00:00");msg+=end<=E?' <span class="ok">'+P.fits+'</span>':' <span class="miss">'+P.late1+" "+money(Math.ceil(A/Math.max(1,monthsBetween(start,E))*100)/100,d)+" "+P.late2+"</span>"}
+ $("plantxt").innerHTML=msg}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",D.A,V)+" "+esc(D.et)+" "+party("nomB","adresseB",D.Bn,V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;plan()}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("montant").value||!$("echeanceD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>

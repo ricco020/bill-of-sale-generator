@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kişiler arası satış sözleşmesi örneği (ücretsiz, yazdırılabilir)</title>
+<meta name="description" content="İkinci el telefon, bisiklet, bilgisayar, mobilya veya eşya satışı için kişiler arası satış sözleşmesi örneği, ücretsiz. Satıcıyı, alıcıyı, malı ve fiyatı yazın, yazdırın, imzalayın. Tarayıcıda çalışır, hiçbir veri gönderilmez.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/tr/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/id/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/bill-of-sale-generator/pl/">
+<link rel="alternate" hreflang="tr" href="https://ricco020.github.io/bill-of-sale-generator/tr/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Ücretsiz araç · tarayıcıda çalışır · hiçbir veri gönderilmez veya saklanmaz</p>
+<h1>İki kişi arasında <em>satış sözleşmesi</em>, iki dakikada yazdırmaya ve imzaya hazır</h1>
+<p>İkinci el bir telefonu, bisikleti, bilgisayarı ya da koltuğu başka birine mi satıyorsunuz? Kısa bir sözleşme kimin kime neyi, hangi fiyata, hangi gün sattığını ve alıcının malı ödemeden önce gördüğünü kayda geçirir. Aşağıdaki alanları doldurun: sözleşme siz yazarken güncellenir. İki nüsha yazdırın, iki taraf da imzalasın, her biri birini saklasın.</p>
+
+<section class="card">
+<div class="grid">
+<label>Satıcının adı soyadı<input id="nomA" placeholder="Ayşe Yılmaz"></label>
+<label>Satıcının adresi (isteğe bağlı)<input id="adresseA" placeholder="Atatürk Cad. No: 12, Konak, İzmir"></label>
+<label>Alıcının adı soyadı<input id="nomB" placeholder="Mehmet Demir"></label>
+<label>Alıcının adresi (isteğe bağlı)<input id="adresseB" placeholder=""></label>
+<label>Sözleşme tarihi<input id="dateSignature" type="date"></label>
+<label>İmza yeri (isteğe bağlı)<input id="lieu" placeholder="İzmir"></label>
+<label>Satış fiyatı<input id="prix" placeholder="18.500 TL"></label>
+</div>
+<label style="margin-top:10px">Satılan mal (açıklama, seri numarası)<textarea id="objet" placeholder="iPhone 13, 128 GB, mavi, IMEI 35xxxxxxxxxxxxx, kutusu ve şarj kablosuyla, ekranında küçük bir çizik var"></textarea></label>
+<p style="margin-top:12px"><button id="print">Yazdır / PDF olarak kaydet</button><button id="copy">Metni kopyala</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Mal açıklamasına ne yazılır</h2>
+<p><strong>Telefon, bilgisayar, fotoğraf makinesi:</strong> model, hafıza ve IMEI veya seri numarası. <strong>Bisiklet:</strong> marka, model, kadro numarası. <strong>Mobilya, alet:</strong> ne olduğu ve bilinen her kusur. Açıklama ne kadar ayrıntılıysa, sonradan anlaşmazlık çıkması o kadar zorlaşır.</p>
+<h2>“Görüldüğü haliyle” ve “üçüncü kişilerin haklarından ari”</h2>
+<p>Malın durumu maddesi, alıcının malı incelediğini ve olduğu gibi kabul ettiğini söyler. Mülkiyet maddesi, malın satıcıya ait olduğunu ve rehinli ya da ödenmemiş bir krediyle alınmış olmadığını doğrular. Satıcının bildiği halde söylemediği bir kusur bu maddeyle örtülmez: bilinen kusurları açıklamaya yazın.</p>
+<h2>Araç satışı ve taksitli ödeme</h2>
+<p>Türkiye’de otomobil ve motosiklet satışı noterde yapılır ve bu sözleşme ruhsat sahipliğini değiştirmez: araç için bu örneği değil noter satış sözleşmesini kullanın. Bu örnek, sözleşme günü tamamı ödenen satışlar içindir. Alıcı taksitle ödeyecekse bu aslında aranızda bir borçtur ve ödeme planıyla ayrı bir <a href="../loan/tr/">borç sözleşmesi</a> yapmak daha iyidir.</p>
+
+<div class="app">
+<strong>Teslimatta telefondan mı imzalıyorsunuz?</strong> Android uygulaması <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=tr&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dbill-of-sale-tr">Contract Maker 2027</a>, aynı satış sözleşmesini aynı maddelerle Türkçe olarak ve 7 başka örnekle (hizmet, serbest çalışma, gizlilik, borç, ev arkadaşlığı, çocuk veya evcil hayvan bakımı, eşya kiralama) içerir. İki taraf da ekranda parmağıyla imzalar, PDF paylaşılır. Hesap gerekmez, veriler telefonda kalır. Reklamlı, tek seferlik dışa aktarma veya sınırsız PDF için Pro.
+</div>
+<p class="note">Yalnızca bilgilendirme amaçlı şablon. Hukuki tavsiye değildir. Yasalar ülkeye göre değişir: önemli sözleşmeler için nitelikli bir profesyonele danışın.</p>
+<p class="note">Diğer diller: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../id/" hreflang="id">Bahasa Indonesia</a> · <a href="../pl/" hreflang="pl">Polski</a></p>
+</main>
+<script>
+const D={"C": [["Satış", "{nomA}, {nomB} kişisine şu ürünü satar: {objet}."], ["Fiyat", "Fiyat {prix} olup bu sözleşmenin tarihinde tam olarak ödenir."], ["Durum", "Ürün, {nomB} kişisinin incelediği mevcut durumunda, görüldüğü gibi satılmaktadır."], ["Mülkiyet", "{nomA}, ürünün sahibi olduğunu ve herhangi bir borç veya talepten arî olduğunu teyit eder."], ["Tam sözleşme", "Bu belge, {nomA} ve {nomB} arasındaki konuya ilişkin tam sözleşmedir. Her türlü değişiklik yazılı olarak yapılmalı ve her iki tarafça imzalanmalıdır."], ["İmzalar", "{dateSignature}{lieuTexte} tarihinde imzalanmıştır, iki nüsha halinde, her taraf için birer adet."]], "titre": "Satış Sözleşmesi", "A": "Satıcı", "Bn": "Alıcı", "entre": "Taraflar", "et": "ve", "em": "-", "ment": "Yalnızca bilgilendirme amaçlı şablon. Hukuki tavsiye değildir. Yasalar ülkeye göre değişir: önemli sözleşmeler için nitelikli bir profesyonele danışın.", "miss": {"nomA": "satıcı", "nomB": "alıcı", "objet": "mal", "prix": "fiyat", "dateSignature": "tarih"}, "loc": "tr-TR", "need": "Önce zorunlu alanları doldurun.", "ok": "Kopyalandı."};
+
+const $=id=>document.getElementById(id);
+const F=["nomA","adresseA","nomB","adresseB","dateSignature","lieu","prix","objet"];
+const REQ=["nomA","nomB","dateSignature","prix","objet"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+function fmtDate(v){if(!v)return"";const d=new Date(v+"T12:00:00");return d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"})}
+function vals(){const v={};F.forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fmtDate(v.dateSignature);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+let V;
+function render(){V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+D.entre+" "+party("nomA","adresseA",D.A)+" "+D.et+" "+party("nomB","adresseB",D.Bn)+"</p>";
+D.C.forEach(c=>{h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+h+='<div class="sig"><div>'+D.A+": "+(V.nomA?esc(V.nomA):"")+"</div><div>"+D.Bn+": "+(V.nomB?esc(V.nomB):"")+"</div></div>";
+h+='<p class="note">'+esc(D.ment)+"</p>";
+$("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{const miss=REQ.filter(k=>!$(k).value.trim());if(miss.length){$("msg").textContent=D.need;return}
+navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
