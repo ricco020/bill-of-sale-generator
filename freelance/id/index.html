@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surat Perjanjian Kerja Freelance (contoh kontrak gratis, siap cetak)</title>
+<meta name="description" content="Contoh gratis surat perjanjian kerja freelance: hasil kerja, honor, uang muka (DP), revisi dan kepemilikan hasil kerja, dengan hitungan DP dan pelunasan. Isi, cetak, tanda tangan. Berjalan di browser, tidak ada data yang dikirim.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/freelance/id/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/freelance/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/freelance/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/freelance/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/freelance/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/freelance/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/freelance/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/freelance/id/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/freelance/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Alat gratis · berjalan di browser · tidak ada data yang dikirim atau disimpan</p>
+<h1>Mulai proyek freelance? <em>Ruang lingkup dan honor dalam satu halaman.</em></h1>
+<p>Kebanyakan sengketa proyek freelance berasal dari tiga hal yang tidak pernah ditulis: apa persisnya yang diserahkan, berapa kali revisi termasuk, dan sejak kapan hasil kerja menjadi milik klien. Kontrak satu halaman ini menetapkannya. Isi kolom di bawah: kontrak diperbarui saat Anda mengetik, dan kotak pembayaran menunjukkan persentase DP dan sisa pelunasan. Cetak dua rangkap, kedua pihak menandatangani, masing-masing menyimpan satu.</p>
+
+<section class="card">
+<div class="grid">
+<label>Nama klien<input id="nomA" placeholder="Kopi Pelabuhan"></label>
+<label>Alamat klien (opsional)<input id="adresseA"></label>
+<label>Nama freelancer<input id="nomB" placeholder="Rina Wulandari"></label>
+<label>Alamat freelancer (opsional)<input id="adresseB"></label>
+<label>Tanggal kontrak<input id="dateSignature" type="date"></label>
+<label>Tempat penandatanganan (opsional)<input id="lieu" placeholder="Surabaya"></label>
+<label>Honor proyek (angka)<input id="fee" type="number" min="1" step="any" placeholder="5000000"></label>
+<label>Mata uang<input id="dev" value="Rp" maxlength="4"></label>
+<label>Uang muka (DP) sebelum mulai (opsional)<input id="dep" type="number" min="0" step="any" placeholder="1500000"></label>
+<label>Tanggal penyerahan<input id="livraisonD" type="date"></label>
+<label>Jumlah revisi termasuk (opsional)<input id="revisions" type="number" min="0" step="1" placeholder="2"></label>
+</div>
+<label style="margin-top:10px">Proyek dan hasil kerja<textarea id="objet" placeholder="satu logo berwarna dan hitam putih, diserahkan dalam format SVG dan PNG, dengan panduan merek satu halaman"></textarea></label>
+<p style="margin-top:12px"><button id="print">Cetak / simpan PDF</button><button id="copy">Salin teks</button> <span id="msg"></span></p>
+<p id="paytxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Tulis hasil kerja sebagai file, bukan sebagai usaha</h2>
+<p>«Desain website» bisa berarti sepuluh halaman atau sepuluh jam. «Rancangan halaman beranda dan halaman kontak dalam file Figma» bisa diperiksa pada tanggal penyerahan. Klausul Proyek mencetak teks Anda apa adanya: sebutkan file, format dan jumlahnya.</p>
+<h2>Uang muka (DP)</h2>
+<p>DP sebelum mulai melindungi freelancer jika klien membatalkan, dan klausul Uang muka menyatakan bahwa DP dipotong dari honor total, tidak ada yang membayar dua kali. Seperempat sampai separuh honor adalah kebiasaan umum. Kotak di atas menunjukkan persentase dan sisanya. Klausul ini hanya muncul jika Anda mengisi DP.</p>
+<h2>Revisi dan kepemilikan</h2>
+<p>Revisi tanpa batas mengubah harga tetap menjadi kerja tanpa bayaran: tulis angkanya, revisi tambahan dihitung terpisah. Klausul Kepemilikan memindahkan hasil kerja hanya setelah pelunasan penuh, cara paling sederhana agar tagihan terakhir dibayar.</p>
+<h2>Di Indonesia</h2>
+<p>Jika klien adalah badan usaha, honor freelancer perorangan biasanya dipotong PPh Pasal 21 oleh klien: sepakati sejak awal apakah angka di kontrak adalah sebelum atau sesudah potongan. Meterai Rp10.000 bukan syarat sahnya kontrak, tetapi dokumen yang ingin dipakai sebagai alat bukti di pengadilan harus bermeterai (UU No. 10 Tahun 2020).</p>
+
+<div class="app">
+<strong>Menandatangani langsung dengan klien?</strong> Aplikasi Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=id&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dfreelance-contract-id">Contract Maker 2027</a> berisi kontrak freelance yang sama dengan klausul yang sama dalam bahasa Indonesia, ditambah 7 contoh lain (jual beli antar pribadi, pinjam uang, jasa, kerahasiaan, berbagi tempat tinggal, pengasuhan anak atau hewan, sewa barang). Kedua pihak menandatangani dengan jari di layar, lalu PDF dibagikan. Tanpa akun, data tetap di ponsel. Dengan iklan, satu ekspor tunggal atau Pro untuk PDF tanpa batas. Gratis juga di situs ini: <a href="../../nda/id/">surat perjanjian kerahasiaan</a>, <a href="../../id/">surat perjanjian jual beli</a>.
+</div>
+<p class="note">Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.</p>
+<p class="note">Bahasa lain: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a></p>
+</main>
+<script>
+const D={"C": [["Proyek", "{nomB} akan menyerahkan kepada {nomA}: {objet}, paling lambat {livraison}."], ["Biaya", "Total biaya adalah {prix}."], ["Uang muka", "Uang muka sebesar {acompte} dibayarkan sebelum pekerjaan dimulai dan dikurangkan dari total biaya.", "acompte"], ["Revisi", "Biaya mencakup {revisions} putaran revisi. Perubahan lebih lanjut dikutip secara terpisah.", "revisions"], ["Kepemilikan", "Kepemilikan hasil kerja final beralih kepada {nomA} setelah biaya total dibayar lunas."], ["Kontraktor independen", "{nomB} bekerja sebagai kontraktor independen, bukan sebagai karyawan {nomA}."], ["Perjanjian menyeluruh", "Dokumen ini merupakan perjanjian menyeluruh antara {nomA} dan {nomB} mengenai pokok persoalannya. Setiap perubahan harus dibuat secara tertulis dan ditandatangani oleh kedua pihak."], ["Tanda tangan", "Ditandatangani pada {dateSignature}{lieuTexte}, dalam dua rangkap, satu untuk masing-masing pihak."]], "titre": "Kontrak Freelance", "A": "Klien", "Bn": "Freelancer", "entre": "Antara", "et": "dan", "em": "di", "ment": "Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.", "miss": {"nomA": "klien", "nomB": "freelancer", "objet": "hasil kerja", "prix": "honor", "livraison": "tanggal penyerahan", "dateSignature": "tanggal"}, "loc": "id-ID", "need": "Isi dulu kolom yang wajib.", "ok": "Tersalin.", "pay": {"lab": "Pembayaran:", "ask": "Isi honor proyek.", "bad": "Uang muka sama dengan atau lebih besar dari honor: turunkan, atau kosongkan kolom jika semuanya dibayar di muka.", "dep": "DP {d} ({p} % dari honor) sebelum mulai, sisa {b}. Kepemilikan hasil kerja berpindah ke klien setelah pelunasan.", "none": "tanpa DP, seluruh {f} dibayar kemudian. Kepemilikan hasil kerja berpindah ke klien setelah pelunasan."}, "pre": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+const fd=v=>v?parseU(v).toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.pre?d+" "+s:s+" "+d};
+function pay(fee,dep){if(!(fee>0))return null;const X=dep>0?dep:0;return {pct:(Math.round(X/fee*1000)/10).toLocaleString(D.loc),balance:Math.round((fee-X)*100)/100,bad:X>=fee}}
+const Y=D.pay;
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim());v.objet=v.objet.replace(/\.$/,"");
+ const d=$("dev").value.trim();v.prix=+$("fee").value>0?money($("fee").value,d):"";v.acompte=+$("dep").value>0?money($("dep").value,d):"";
+ const r=parseInt($("revisions").value,10);v.revisions=r>0?String(r):"";v.livraison=fd($("livraisonD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const P=pay(+$("fee").value,+$("dep").value),d=$("dev").value.trim(),L="<strong>"+Y.lab+"</strong> ";
+ $("paytxt").innerHTML=!P?L+Y.ask:P.bad?L+'<span class="miss">'+Y.bad+"</span>":(+$("dep").value>0?L+Y.dep.replace("{d}",money($("dep").value,d)).replace("{p}",P.pct).replace("{b}",money(P.balance,d)):L+Y.none.replace("{f}",money($("fee").value,d)))}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(+$("fee").value>0)||!$("livraisonD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>

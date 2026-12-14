@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surat Perjanjian Kerahasiaan sederhana (contoh NDA gratis, siap cetak)</title>
+<meta name="description" content="Contoh gratis surat perjanjian kerahasiaan sepihak (NDA): pihak pengungkap, pihak penerima, tujuan dan jangka waktu, dengan tanggal berakhir yang tepat. Isi, cetak, tanda tangan. Berjalan di browser, tidak ada data yang dikirim.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/nda/id/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/nda/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/nda/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/nda/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/nda/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/nda/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/nda/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/nda/id/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/nda/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Alat gratis · berjalan di browser · tidak ada data yang dikirim atau disimpan</p>
+<h1>Mau menunjukkan ide Anda ke orang lain? <em>Minta dia menandatangani perjanjian kerahasiaan dulu.</em></h1>
+<p>Mempresentasikan produk ke pabrik, memberi daftar pelanggan ke pemasok, menunjukkan rencana bisnis ke calon mitra: NDA singkat menjelaskan aturannya sebelum apa pun dibagikan. Isi kolom di bawah: perjanjian diperbarui saat Anda mengetik dan menunjukkan tanggal tepat berakhirnya kewajiban kerahasiaan. Cetak dua rangkap, kedua pihak menandatangani, masing-masing menyimpan satu.</p>
+
+<section class="card">
+<div class="grid">
+<label>Pihak pengungkap (yang membagikan informasi)<input id="nomA" placeholder="CV Aurora Kreatif"></label>
+<label>Alamat pihak pengungkap (opsional)<input id="adresseA"></label>
+<label>Pihak penerima (yang menerima informasi)<input id="nomB" placeholder="Budi Santoso"></label>
+<label>Alamat pihak penerima (opsional)<input id="adresseB"></label>
+<label>Tanggal perjanjian<input id="dateSignature" type="date"></label>
+<label>Tempat penandatanganan (opsional)<input id="lieu" placeholder="Bandung"></label>
+<label>Jangka waktu kerahasiaan (tahun)<input id="duree" type="number" min="1" max="99" step="1" value="2"></label>
+</div>
+<label style="margin-top:10px">Tujuan berbagi informasi<textarea id="objet" placeholder="Penjajakan kerja sama produksi lampu Aurora"></textarea></label>
+<p style="margin-top:12px"><button id="print">Cetak / simpan PDF</button><button id="copy">Salin teks</button> <span id="msg"></span></p>
+<p id="endtxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Sepihak, bukan timbal balik</h2>
+<p>Ini NDA sepihak: hanya pihak pengungkap yang membagikan rahasia, hanya pihak penerima yang berjanji menjaganya. Itu situasi kebanyakan pertemuan pertama (presentasi ke investor, freelancer yang mengakses file Anda, calon pembeli yang melihat angka usaha Anda). Jika kedua pihak sama-sama membagikan informasi rahasia, tanda tangani dua kali dengan peran ditukar.</p>
+<h2>Tujuan yang sempit</h2>
+<p>Klausul Kerahasiaan hanya mengizinkan informasi dipakai untuk tujuan yang ditulis. «Diskusi bisnis» hampir tidak melindungi apa pun. «Penjajakan kerja sama produksi lampu yang diperlihatkan pada 12 Januari» adalah batas yang nyata.</p>
+<h2>Berapa lama?</h2>
+<p>Satu sampai tiga tahun adalah jangka waktu yang lazim untuk sebuah negosiasi, karena kebanyakan informasi cepat kehilangan nilainya. Jangka waktu dihitung dari tanggal perjanjian dan kolom di atas menunjukkan tanggal berakhir yang tepat (perjanjian tanggal 29 Februari berakhir 28 Februari pada tahun tanpa tanggal 29). Rahasia dagang yang sesungguhnya, seperti resep atau kode sumber, juga dilindungi UU No. 30 Tahun 2000 tentang Rahasia Dagang selama dijaga kerahasiaannya, hal yang tidak diatur oleh contoh sederhana ini.</p>
+<h2>Meterai</h2>
+<p>Meterai Rp10.000 bukan syarat sahnya perjanjian, tetapi dokumen yang ingin dipakai sebagai alat bukti di pengadilan harus bermeterai (UU No. 10 Tahun 2020). Tempelkan meterai di atas tanda tangan pihak penerima, karena dialah yang memikul kewajiban.</p>
+
+<div class="app">
+<strong>Menandatangani langsung di tempat?</strong> Aplikasi Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=id&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dnda-template-id">Contract Maker 2027</a> berisi perjanjian kerahasiaan yang sama dengan klausul yang sama dalam bahasa Indonesia, ditambah 7 contoh lain (jual beli antar pribadi, pinjam uang, jasa, freelance, berbagi tempat tinggal, pengasuhan anak atau hewan, sewa barang). Kedua pihak menandatangani dengan jari di layar, lalu PDF dibagikan. Tanpa akun, data tetap di ponsel. Dengan iklan, satu ekspor tunggal atau Pro untuk PDF tanpa batas. Gratis juga di situs ini: <a href="../../id/">surat perjanjian jual beli</a>, <a href="../../loan/id/">surat perjanjian pinjam uang</a>.
+</div>
+<p class="note">Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.</p>
+<p class="note">Bahasa lain: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a></p>
+</main>
+<script>
+const D={"C": [["Tujuan", "{nomA} akan berbagi informasi rahasia dengan {nomB} untuk tujuan berikut: {objet}."], ["Kerahasiaan", "{nomB} setuju untuk tidak mengungkapkan informasi ini kepada siapa pun dan hanya menggunakannya untuk tujuan di atas."], ["Pengecualian", "Ini tidak mencakup informasi yang sudah bersifat publik atau yang telah {nomB} ketahui sebelum menerimanya."], ["Durasi", "Kewajiban ini berlaku selama {duree} tahun sejak tanggal perjanjian ini."], ["Pengembalian informasi", "Atas permintaan, {nomB} mengembalikan atau menghapus semua informasi rahasia yang diterima."], ["Perjanjian menyeluruh", "Dokumen ini merupakan perjanjian menyeluruh antara {nomA} dan {nomB} mengenai pokok persoalannya. Setiap perubahan harus dibuat secara tertulis dan ditandatangani oleh kedua pihak."], ["Tanda tangan", "Ditandatangani pada {dateSignature}{lieuTexte}, dalam dua rangkap, satu untuk masing-masing pihak."]], "titre": "Perjanjian Kerahasiaan", "A": "Pihak pengungkap", "Bn": "Pihak penerima", "entre": "Antara", "et": "dan", "em": "di", "ment": "Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.", "miss": {"nomA": "pihak pengungkap", "nomB": "pihak penerima", "objet": "tujuan", "duree": "tahun", "dateSignature": "tanggal"}, "loc": "id-ID", "need": "Isi dulu kolom yang wajib.", "ok": "Tersalin.", "end": {"lab": "Kerahasiaan berakhir pada:", "ask": "Isi tanggal dan jangka waktu.", "y1": "tahun", "yn": "tahun", "after": "setelah"}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const fdU=d=>d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"});
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+function plusYears(v,n){const s=parseU(v),y=s.getUTCFullYear()+n,m=s.getUTCMonth(),last=new Date(Date.UTC(y,m+1,0)).getUTCDate();return new Date(Date.UTC(y,m,Math.min(s.getUTCDate(),last)))}
+const E=D.end;
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim());v.objet=v.objet.replace(/\.$/,"");
+ const n=parseInt($("duree").value,10);v.duree=n>0?String(n):"";v.dateSignature=$("dateSignature").value?fdU(parseU($("dateSignature").value)):"";v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const d=$("dateSignature").value,n=parseInt($("duree").value,10);
+ $("endtxt").innerHTML="<strong>"+E.lab+"</strong> "+(d&&n>0?fdU(plusYears(d,n))+" ("+n+" "+(n>1?E.yn:E.y1)+" "+E.after+" "+fdU(parseU(d))+").":E.ask)}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(parseInt($("duree").value,10)>0)){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
