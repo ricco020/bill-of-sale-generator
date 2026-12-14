@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umowa kupna-sprzedaży między osobami prywatnymi (darmowy wzór do druku)</title>
+<meta name="description" content="Darmowy wzór umowy kupna-sprzedaży samochodu, motocykla, roweru, telefonu lub mebli między osobami prywatnymi. Wpisz sprzedającego, kupującego, przedmiot i cenę, wydrukuj, podpiszcie. Działa w przeglądarce, nic nie jest wysyłane.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/pl/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/id/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/bill-of-sale-generator/pl/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Darmowe narzędzie · działa w przeglądarce · nic nie jest wysyłane ani zapisywane</p>
+<h1><em>Umowa kupna-sprzedaży</em> między osobami prywatnymi w dwie minuty, gotowa do druku i podpisu</h1>
+<p>Sprzedajesz używany samochód, motocykl, rower, telefon albo kanapę innej osobie? Krótka umowa zapisuje, kto co komu sprzedaje, za jaką cenę, w jakim dniu i że kupujący obejrzał przedmiot przed zapłatą. Wypełnij pola poniżej: umowa aktualizuje się w trakcie pisania. Wydrukuj dwa egzemplarze, obie strony podpisują, każda zatrzymuje jeden.</p>
+
+<section class="card">
+<div class="grid">
+<label>Imię i nazwisko sprzedającego<input id="nomA" placeholder="Anna Kowalska"></label>
+<label>Adres sprzedającego (opcjonalnie)<input id="adresseA" placeholder="ul. Długa 12, 31-147 Kraków"></label>
+<label>Imię i nazwisko kupującego<input id="nomB" placeholder="Piotr Nowak"></label>
+<label>Adres kupującego (opcjonalnie)<input id="adresseB" placeholder=""></label>
+<label>Data umowy<input id="dateSignature" type="date"></label>
+<label>Miejsce podpisania (opcjonalnie)<input id="lieu" placeholder="Kraków"></label>
+<label>Cena sprzedaży<input id="prix" placeholder="18 500 zł"></label>
+</div>
+<label style="margin-top:10px">Przedmiot sprzedaży (opis, numer seryjny)<textarea id="objet" placeholder="Toyota Yaris 2017, srebrna, nr rej. KR 12345, VIN VNKKxxxxxxxxxxxxx, przebieg 98 000 km, z dowodem rejestracyjnym i kartą pojazdu"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drukuj / zapisz jako PDF</button><button id="copy">Kopiuj tekst</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Co wpisać w opisie przedmiotu</h2>
+<p><strong>Samochód, motocykl:</strong> marka, model, rok produkcji, kolor, numer rejestracyjny, numer VIN, przebieg i przekazane dokumenty (dowód rejestracyjny, karta pojazdu, polisa OC). <strong>Rower:</strong> marka, model, numer ramy. <strong>Telefon, laptop, aparat:</strong> model i IMEI lub numer seryjny. <strong>Meble, narzędzia:</strong> co to jest i każda znana wada. Im dokładniejszy opis, tym trudniej o spór później.</p>
+<h2>„W stanie obejrzanym” i „wolny od praw osób trzecich”</h2>
+<p>Klauzula o stanie przedmiotu mówi, że kupujący obejrzał przedmiot i przyjmuje go takim, jaki jest. Klauzula o własności potwierdza, że przedmiot należy do sprzedającego i nie jest zastawiony ani kupiony na kredyt, który nie został spłacony. Przy pojeździe umowa nie zastępuje formalności: sprzedający w ciągu 30 dni zgłasza zbycie pojazdu w wydziale komunikacji i informuje ubezpieczyciela, a kupujący w ciągu 30 dni rejestruje pojazd na siebie.</p>
+<h2>Podatek PCC i płatność w całości</h2>
+<p>Kupujący płaci podatek od czynności cywilnoprawnych (PCC) w wysokości 2 % wartości rynkowej i składa deklarację PCC-3 w ciągu 14 dni od podpisania umowy. Sprzedaż rzeczy ruchomej o wartości do 1000 zł jest z tego podatku zwolniona. Ten wzór dotyczy sprzedaży zapłaconej w całości w dniu umowy. Jeśli kupujący płaci w ratach, to w praktyce pożyczka między wami i lepiej spisać ją osobno z harmonogramem spłat.</p>
+
+<div class="app">
+<strong>Podpisujecie przy przekazaniu, z telefonu?</strong> Aplikacja na Androida <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=pl&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dbill-of-sale-pl">Contract Maker 2027</a> zawiera tę samą umowę kupna-sprzedaży z tymi samymi klauzulami po polsku i 7 innych wzorów (usługi, freelance, poufność, pożyczka, wspólne mieszkanie, opieka nad dzieckiem lub zwierzęciem, wynajem rzeczy). Obie strony podpisują palcem na ekranie, a PDF się udostępnia. Bez konta, dane zostają w telefonie. Z reklamami, pojedynczy eksport albo Pro do PDF bez limitu.
+</div>
+<p class="note">Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.</p>
+<p class="note">Inne języki: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../id/" hreflang="id">Bahasa Indonesia</a></p>
+</main>
+<script>
+const D={"C": [["Sprzedaż", "{nomA} sprzedaje {nomB} następujący przedmiot: {objet}."], ["Cena", "Cena wynosi {prix} i jest płatna w całości w dniu zawarcia niniejszej umowy."], ["Stan", "Przedmiot jest sprzedawany w obecnym stanie, który {nomB} sprawdził(a)."], ["Własność", "{nomA} oświadcza, że jest właścicielem przedmiotu i że jest on wolny od wszelkich długów i roszczeń."], ["Całość umowy", "Niniejszy dokument stanowi całość porozumienia między {nomA} a {nomB} w jego przedmiocie. Wszelkie zmiany wymagają formy pisemnej i podpisu obu stron."], ["Podpisy", "Podpisano dnia {dateSignature}{lieuTexte}, w dwóch egzemplarzach, po jednym dla każdej ze stron."]], "titre": "Umowa kupna-sprzedaży", "A": "Sprzedający", "Bn": "Kupujący", "entre": "Pomiędzy", "et": "a", "em": "w miejscowości", "ment": "Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.", "miss": {"nomA": "sprzedający", "nomB": "kupujący", "objet": "przedmiot", "prix": "cena", "dateSignature": "data"}, "loc": "pl-PL", "need": "Najpierw wypełnij pola obowiązkowe.", "ok": "Skopiowano."};
+
+const $=id=>document.getElementById(id);
+const F=["nomA","adresseA","nomB","adresseB","dateSignature","lieu","prix","objet"];
+const REQ=["nomA","nomB","dateSignature","prix","objet"];
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+function fmtDate(v){if(!v)return"";const d=new Date(v+"T12:00:00");return d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"})}
+function vals(){const v={};F.forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fmtDate(v.dateSignature);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+let V;
+function render(){V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+D.entre+" "+party("nomA","adresseA",D.A)+" "+D.et+" "+party("nomB","adresseB",D.Bn)+"</p>";
+D.C.forEach(c=>{h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+h+='<div class="sig"><div>'+D.A+": "+(V.nomA?esc(V.nomA):"")+"</div><div>"+D.Bn+": "+(V.nomB?esc(V.nomB):"")+"</div></div>";
+h+='<p class="note">'+esc(D.ment)+"</p>";
+$("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{const miss=REQ.filter(k=>!$(k).value.trim());if(miss.length){$("msg").textContent=D.need;return}
+navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
