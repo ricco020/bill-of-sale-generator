@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surat perjanjian pinjam uang (contoh gratis dengan jadwal cicilan)</title>
+<meta name="description" content="Contoh surat perjanjian pinjam uang antar keluarga atau teman, gratis, dengan pengecekan apakah cicilan bulanan selesai sebelum tanggal pelunasan. Isi, cetak, tanda tangani. Berjalan di browser, tidak ada data yang dikirim.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/loan/id/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/loan/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/loan/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/loan/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/loan/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/loan/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/loan/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/loan/id/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/loan/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Alat gratis · berjalan di browser · tidak ada data yang dikirim atau disimpan</p>
+<h1>Meminjamkan uang ke <em>keluarga atau teman</em>? Tuliskan di atas kertas.</h1>
+<p>Kebanyakan utang piutang dalam keluarga jadi masalah karena satu pertanyaan: “kapan sebenarnya saya harus melunasinya?”. Perjanjian satu halaman menjawabnya sebelum pertanyaan itu muncul. Isi kolom di bawah: perjanjian diperbarui saat Anda mengetik, dan pengecekan cicilan menunjukkan apakah cicilan bulanan selesai sebelum tanggal yang disepakati. Cetak dua rangkap, kedua pihak menandatangani, masing-masing menyimpan satu.</p>
+
+<section class="card">
+<div class="grid">
+<label>Nama pemberi pinjaman<input id="nomA" placeholder="Siti Rahayu"></label>
+<label>Alamat pemberi pinjaman (opsional)<input id="adresseA"></label>
+<label>Nama peminjam<input id="nomB" placeholder="Budi Santoso"></label>
+<label>Alamat peminjam (opsional)<input id="adresseB"></label>
+<label>Tanggal perjanjian<input id="dateSignature" type="date"></label>
+<label>Tempat penandatanganan (opsional)<input id="lieu" placeholder="Bandung"></label>
+<label>Jumlah pinjaman (angka)<input id="montant" type="number" min="1" step="any" placeholder="3000000"></label>
+<label>Simbol mata uang<input id="dev" value="Rp" maxlength="4"></label>
+<label>Tanggal pelunasan<input id="echeanceD" type="date"></label>
+<label>Cicilan bulanan (opsional)<input id="mens" type="number" min="0" step="any" placeholder="250000"></label>
+</div>
+<p style="margin-top:12px"><button id="print">Cetak / simpan PDF</button><button id="copy">Salin teks</button> <span id="msg"></span></p>
+</section>
+
+<section class="card" id="planbox">
+<strong>Pengecekan cicilan</strong>
+<p id="plantxt"></p>
+<table class="plan" id="plan"></table>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Bagaimana dengan bunga?</h2>
+<p>Contoh ini tidak memuat klausul bunga. Menurut KUH Perdata (Pasal 1765), bunga atas pinjaman uang boleh diperjanjikan, jadi bunga hanya berlaku jika ditulis. Jika pinjaman tanpa bunga, seperti kebanyakan pinjaman dalam keluarga, tulis tangan di bawah klausul Pinjaman “Pinjaman ini tanpa bunga” sebelum menandatangani.</p>
+<h2>Meterai dan saksi</h2>
+<p>Meterai Rp10.000 bukan syarat sahnya perjanjian, tetapi dokumen yang ingin dipakai sebagai alat bukti di pengadilan harus bermeterai (UU No. 10 Tahun 2020). Tempelkan meterai di atas tanda tangan peminjam. Dua orang saksi yang ikut menandatangani membuat perjanjian lebih kuat jika suatu hari terjadi sengketa.</p>
+<h2>Cicilan dan tanggal pelunasan</h2>
+<p>Klausul Pelunasan menetapkan tanggal batas. Klausul Cicilan hanya muncul jika Anda mengisi jumlah bulanan. Jika keduanya diisi, keduanya harus cocok: Rp3.000.000 dengan cicilan Rp250.000 per bulan berarti 12 cicilan, jadi tanggal batas harus paling cepat 12 bulan setelah cicilan pertama. Pengecekan di atas menghitungnya, dengan cicilan pertama satu bulan setelah tanggal perjanjian. Simpan bukti setiap pembayaran: transfer bank dengan keterangan lebih baik daripada uang tunai.</p>
+
+<div class="app">
+<strong>Menandatangani di meja makan?</strong> Aplikasi Android <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=id&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dloan-agreement-id">Contract Maker 2027</a> berisi perjanjian pinjam uang yang sama dengan klausul yang sama dalam bahasa Indonesia, ditambah 7 contoh lain (jual beli antar pribadi, jasa, freelance, kerahasiaan, berbagi tempat tinggal, pengasuhan anak atau hewan, sewa barang). Kedua pihak menandatangani dengan jari di layar, lalu PDF dibagikan. Tanpa akun, data tetap di ponsel. Dengan iklan, satu ekspor tunggal atau Pro untuk PDF tanpa batas.
+</div>
+<p class="note">Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.</p>
+<p class="note">Bahasa lain: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a></p>
+</main>
+<script>
+const D={"C": [["Pinjaman", "{nomA} meminjamkan {prix} kepada {nomB}, yang mengakui penerimaannya."], ["Pelunasan", "{nomB} setuju melunasi seluruh jumlah selambat-lambatnya pada {echeance}."], ["Cicilan", "Pelunasan dilakukan dengan cicilan bulanan sebesar {mensualite}.", "mensualite"], ["Pelunasan awal", "{nomB} dapat melunasi sebagian atau seluruh jumlah lebih awal tanpa biaya tambahan."], ["Perjanjian menyeluruh", "Dokumen ini merupakan perjanjian menyeluruh antara {nomA} dan {nomB} mengenai pokok persoalannya. Setiap perubahan harus dibuat secara tertulis dan ditandatangani oleh kedua pihak."], ["Tanda tangan", "Ditandatangani pada {dateSignature}{lieuTexte}, dalam dua rangkap, satu untuk masing-masing pihak."]], "titre": "Perjanjian Pinjaman Pribadi", "A": "Pemberi pinjaman", "Bn": "Peminjam", "entre": "Antara", "et": "dan", "em": "di", "ment": "Templat hanya untuk informasi. Bukan nasihat hukum. Hukum berbeda-beda di setiap negara: konsultasikan dengan profesional untuk kontrak penting.", "miss": {"nomA": "pemberi pinjaman", "nomB": "peminjam", "prix": "jumlah", "echeance": "tanggal pelunasan", "dateSignature": "tanggal"}, "loc": "id-ID", "need": "Isi dulu kolom yang wajib.", "ok": "Tersalin.", "pl": {"box": "Pengecekan cicilan", "ask": "Isi jumlah pinjaman, cicilan bulanan dan tanggal perjanjian.", "th": ["No.", "Jatuh tempo", "Cicilan", "Sisa"], "one": "cicilan", "many": "cicilan", "of": "sebesar", "lastone": "dan satu cicilan terakhir sebesar", "due": "Cicilan terakhir pada", "fits": "Selesai sebelum tanggal pelunasan.", "late1": "Selesai setelah tanggal pelunasan: naikkan cicilan menjadi paling sedikit", "late2": "atau mundurkan tanggalnya."}, "after": false};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const money=(n,d)=>{const s=Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});return D.after?s+" "+d:d+" "+s};
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu"].forEach(k=>v[k]=$(k).value.trim());
+ const d=$("dev").value.trim();v.prix=$("montant").value?money($("montant").value,d):"";v.mensualite=+$("mens").value>0?money($("mens").value,d):"";
+ v.echeance=fd($("echeanceD").value);v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function addM(d,m){const x=new Date(d);const day=x.getDate();x.setMonth(x.getMonth()+m);if(x.getDate()!==day)x.setDate(0);return x}
+function monthsBetween(a,b){let m=(b.getFullYear()-a.getFullYear())*12+b.getMonth()-a.getMonth();if(addM(a,m)>b)m--;return m}
+const P=D.pl;
+function plan(){const A=+$("montant").value,M=+$("mens").value,s=$("dateSignature").value,e=$("echeanceD").value,d=$("dev").value.trim();
+ const t=$("plan");t.innerHTML="";if(!(A>0&&M>0&&s)){$("plantxt").textContent=P.ask;return}
+ const n=Math.ceil(A/M-1e-9),last=Math.round((A-M*(n-1))*100)/100,start=new Date(s+"T12:00:00"),end=addM(start,n);
+ let h="<tr>"+P.th.map(x=>"<th>"+x+"</th>").join("")+"</tr>",left=A;
+ for(let i=1;i<=n;i++){const p=i<n?M:last;left=Math.round((left-p)*100)/100;if(n<=36||i<=3||i>n-3)h+=`<tr><td>${i}</td><td>${fd(addM(start,i).toISOString().slice(0,10))}</td><td>${money(p,d)}</td><td>${money(left,d)}</td></tr>`;else if(i===4)h+="<tr><td colspan=4>...</td></tr>"}
+ t.innerHTML=h;let msg=`${n} ${n>1?P.many:P.one}: ${n>1?(n-1)+" "+P.of+" "+money(M,d)+" "+P.lastone+" "+money(last,d):money(last,d)}. ${P.due} ${fd(end.toISOString().slice(0,10))}.`;
+ if(e){const E=new Date(e+"T12:00:00");msg+=end<=E?' <span class="ok">'+P.fits+'</span>':' <span class="miss">'+P.late1+" "+money(Math.ceil(A/Math.max(1,monthsBetween(start,E))*100)/100,d)+" "+P.late2+"</span>"}
+ $("plantxt").innerHTML=msg}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",D.A,V)+" "+esc(D.et)+" "+party("nomB","adresseB",D.Bn,V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;plan()}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("montant").value||!$("echeanceD").value){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
