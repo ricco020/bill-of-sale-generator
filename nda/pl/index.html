@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prosta umowa o zachowaniu poufności (darmowy wzór NDA do druku)</title>
+<meta name="description" content="Darmowy wzór jednostronnej umowy o zachowaniu poufności (NDA): strona ujawniająca, strona otrzymująca, cel i czas trwania, z dokładną datą końca. Wypełnij, wydrukuj, podpiszcie. Działa w przeglądarce, nic nie jest wysyłane.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/nda/pl/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/nda/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/nda/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/nda/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/nda/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/nda/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/nda/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/nda/id/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/bill-of-sale-generator/nda/pl/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/nda/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Darmowe narzędzie · działa w przeglądarce · nic nie jest wysyłane ani zapisywane</p>
+<h1>Pokazujesz komuś swój pomysł? <em>Najpierw podpiszcie prostą umowę o poufności.</em></h1>
+<p>Prezentacja produktu producentowi, przekazanie listy klientów podwykonawcy, pokazanie biznesplanu przyszłemu wspólnikowi: krótka umowa NDA ustala zasady, zanim cokolwiek zostanie przekazane. Wypełnij pola poniżej: umowa aktualizuje się w trakcie pisania i pokazuje dokładny dzień, w którym kończy się obowiązek poufności. Wydrukuj dwa egzemplarze, obie strony podpisują, każda zatrzymuje jeden.</p>
+
+<section class="card">
+<div class="grid">
+<label>Strona ujawniająca (przekazuje informacje)<input id="nomA" placeholder="Studio Aurora sp. z o.o."></label>
+<label>Adres strony ujawniającej (opcjonalnie)<input id="adresseA"></label>
+<label>Strona otrzymująca (otrzymuje informacje)<input id="nomB" placeholder="Piotr Nowak"></label>
+<label>Adres strony otrzymującej (opcjonalnie)<input id="adresseB"></label>
+<label>Data umowy<input id="dateSignature" type="date"></label>
+<label>Miejsce podpisania (opcjonalnie)<input id="lieu" placeholder="Wrocław"></label>
+<label>Czas trwania poufności (lata)<input id="duree" type="number" min="1" max="99" step="1" value="2"></label>
+</div>
+<label style="margin-top:10px">Cel przekazania informacji<textarea id="objet" placeholder="ocena możliwej współpracy przy produkcji lampy Aurora"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drukuj / zapisz jako PDF</button><button id="copy">Kopiuj tekst</button> <span id="msg"></span></p>
+<p id="endtxt"></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Jednostronna, nie wzajemna</h2>
+<p>To jednostronna umowa NDA: tylko strona ujawniająca przekazuje tajemnice i tylko strona otrzymująca zobowiązuje się ich strzec. Tak wygląda większość pierwszych rozmów (prezentacja dla inwestora, freelancer z dostępem do Twoich plików, kupujący, który ogląda Twoje wyniki). Jeśli obie strony przekazują poufne informacje, podpiszcie ją dwa razy z zamienionymi rolami.</p>
+<h2>Wąsko określony cel</h2>
+<p>Klauzula o poufności pozwala używać informacji tylko w zapisanym celu. „Rozmowy biznesowe” nie chronią prawie niczego. „Ocena współpracy przy produkcji lampy pokazanej 12 stycznia” to realna granica.</p>
+<h2>Na jak długo?</h2>
+<p>Od roku do trzech lat to typowy okres przy negocjacjach, bo większość informacji szybko traci wartość. Okres liczy się od daty umowy, a pole powyżej pokazuje dokładną datę końca (umowa z 29 lutego kończy się 28 lutego w roku bez 29 lutego). Prawdziwe tajemnice przedsiębiorstwa, takie jak receptura czy kod źródłowy, często chroni się bez limitu czasu.</p>
+<h2>A kara umowna?</h2>
+<p>W Polsce do umów o poufności często dopisuje się karę umowną (art. 483 Kodeksu cywilnego), bo szkodę z ujawnienia trudno udowodnić. Ten wzór jej nie zawiera. Jeśli jej potrzebujesz, dopisz kwotę odręcznie przed podpisaniem albo skonsultuj treść z prawnikiem.</p>
+
+<div class="app">
+<strong>Podpisujecie na miejscu?</strong> Aplikacja na Androida <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=pl&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Dnda-template-pl">Contract Maker 2027</a> zawiera tę samą umowę o poufności z tymi samymi klauzulami po polsku i 7 innych wzorów (kupno-sprzedaż, pożyczka, usługi, freelance, wspólne mieszkanie, opieka nad dzieckiem lub zwierzęciem, wynajem rzeczy). Obie strony podpisują palcem na ekranie, a PDF się udostępnia. Bez konta, dane zostają w telefonie. Z reklamami, pojedynczy eksport albo Pro do PDF bez limitu.
+</div>
+<p class="note">Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.</p>
+<p class="note">Inne języki: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../id/" hreflang="id">Bahasa Indonesia</a></p>
+</main>
+<script>
+const D={"C": [["Cel", "{nomA} udostępni {nomB} informacje poufne w następującym celu: {objet}."], ["Poufność", "{nomB} zobowiązuje się nie ujawniać tych informacji nikomu i wykorzystywać je wyłącznie w powyższym celu."], ["Wyłączenia", "Nie dotyczy to informacji już publicznie dostępnych ani informacji znanych {nomB} przed ich otrzymaniem."], ["Czas trwania", "Zobowiązania te obowiązują przez {duree} lat od daty niniejszej umowy."], ["Zwrot informacji", "Na żądanie {nomB} zwraca lub usuwa wszystkie otrzymane informacje poufne."], ["Całość umowy", "Niniejszy dokument stanowi całość porozumienia między {nomA} a {nomB} w jego przedmiocie. Wszelkie zmiany wymagają formy pisemnej i podpisu obu stron."], ["Podpisy", "Podpisano dnia {dateSignature}{lieuTexte}, w dwóch egzemplarzach, po jednym dla każdej ze stron."]], "titre": "Umowa o zachowaniu poufności", "A": "Strona ujawniająca", "Bn": "Strona otrzymująca", "entre": "Pomiędzy", "et": "a", "em": "w miejscowości", "ment": "Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.", "miss": {"nomA": "strona ujawniająca", "nomB": "strona otrzymująca", "objet": "cel", "duree": "lata", "dateSignature": "data"}, "loc": "pl-PL", "need": "Najpierw wypełnij pola obowiązkowe.", "ok": "Skopiowano.", "end": {"lab": "Poufność kończy się:", "ask": "wpisz datę i czas trwania.", "y1": "rok", "yn": "lata", "y5": "lat", "after": "po"}};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").value=new Date().toISOString().slice(0,10);
+const fdU=d=>d.toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric",timeZone:"UTC"});
+const parseU=v=>{const [y,m,d]=v.split("-").map(Number);return new Date(Date.UTC(y,m-1,d))};
+function plusYears(v,n){const s=parseU(v),y=s.getUTCFullYear()+n,m=s.getUTCMonth(),last=new Date(Date.UTC(y,m+1,0)).getUTCDate();return new Date(Date.UTC(y,m,Math.min(s.getUTCDate(),last)))}
+const E=D.end;
+function vals(){const v={};["nomA","adresseA","nomB","adresseB","lieu","objet"].forEach(k=>v[k]=$(k).value.trim());v.objet=v.objet.replace(/\.$/,"");
+ const n=parseInt($("duree").value,10);v.duree=n>0?String(n):"";v.dateSignature=$("dateSignature").value?fdU(parseU($("dateSignature").value)):"";v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function party(n,a,role,V){return fill("{"+n+"}",V)+(V[a]?", "+esc(V[a]):"")+" ("+role+")"}
+function render(){const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+party("nomA","adresseA",esc(D.A),V)+" "+esc(D.et)+" "+party("nomB","adresseB",esc(D.Bn),V)+"</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h;
+ const d=$("dateSignature").value,n=parseInt($("duree").value,10);
+ $("endtxt").innerHTML="<strong>"+E.lab+"</strong> "+(d&&n>0?fdU(plusYears(d,n))+" ("+n+" "+(n>1?(E.y5&&!(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?E.y5:E.yn):E.y1)+" "+E.after+" "+fdU(parseU(d))+").":E.ask)}
+document.addEventListener("input",render);render();
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(!$("nomA").value.trim()||!$("nomB").value.trim()||!$("objet").value.trim()||!(parseInt($("duree").value,10)>0)){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Umowa między współlokatorami (darmowy wzór z podziałem czynszu)</title>
+<meta name="description" content="Darmowy wzór umowy między współlokatorami: udział w czynszu, podział opłat i zasady domowe, z kalkulatorem podziału czynszu według metrażu pokoi. Wypełnij, wydrukuj, podpiszcie. Działa w przeglądarce, nic nie jest wysyłane.">
+<link rel="canonical" href="https://ricco020.github.io/bill-of-sale-generator/roommate/pl/">
+<link rel="alternate" hreflang="en" href="https://ricco020.github.io/bill-of-sale-generator/roommate/">
+<link rel="alternate" hreflang="pt" href="https://ricco020.github.io/bill-of-sale-generator/roommate/pt/">
+<link rel="alternate" hreflang="es" href="https://ricco020.github.io/bill-of-sale-generator/roommate/es/">
+<link rel="alternate" hreflang="fr" href="https://ricco020.github.io/bill-of-sale-generator/roommate/fr/">
+<link rel="alternate" hreflang="de" href="https://ricco020.github.io/bill-of-sale-generator/roommate/de/">
+<link rel="alternate" hreflang="it" href="https://ricco020.github.io/bill-of-sale-generator/roommate/it/">
+<link rel="alternate" hreflang="id" href="https://ricco020.github.io/bill-of-sale-generator/roommate/id/">
+<link rel="alternate" hreflang="pl" href="https://ricco020.github.io/bill-of-sale-generator/roommate/pl/">
+<link rel="alternate" hreflang="x-default" href="https://ricco020.github.io/bill-of-sale-generator/roommate/">
+<style>
+:root{--ink:#1b1a17;--paper:#f6f1e4;--acc:#8a1c1c;--seal:#b8892b;--line:#d8ceb6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:860px;margin:0 auto;padding:26px 16px 60px}
+.kick{font:700 12px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+h1{font:700 clamp(30px,6vw,52px)/1.05 "Palatino Linotype",Palatino,Georgia,serif;margin:10px 0 6px}
+h1 em{color:var(--acc)}
+h2{font:700 24px/1.2 "Palatino Linotype",Palatino,Georgia,serif;margin-top:34px;border-bottom:2px solid var(--ink);padding-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 16px}
+label{font:700 12px "Courier New",monospace;text-transform:uppercase;display:block}
+input,textarea{font:16px Georgia,serif;padding:7px;border:2px solid var(--ink);background:#fffdf7;width:100%;margin-top:3px}
+textarea{min-height:70px}
+.card{background:#fffdf7;border:2px solid var(--ink);box-shadow:7px 7px 0 var(--seal);padding:16px;margin:20px 0}
+.doc{background:#fff;border:1px solid var(--line);padding:28px 30px;margin:20px 0;position:relative}
+.doc h3{text-align:center;font:700 26px "Palatino Linotype",Palatino,serif;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
+.doc .between{text-align:center;font-style:italic;margin:0 0 18px}
+.doc h4{font:700 15px "Courier New",monospace;text-transform:uppercase;margin:16px 0 2px}
+.doc p{margin:0}
+.sig{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:40px}
+.sig div{border-top:1px solid var(--ink);padding-top:4px;font-size:14px}
+.note{font-size:13px;color:#5b5446;margin-top:26px}
+.miss{color:var(--acc);font-weight:700}
+button{font:700 14px "Courier New",monospace;text-transform:uppercase;border:2px solid var(--ink);background:var(--ink);color:#fff;padding:8px 14px;cursor:pointer;margin-right:8px}
+button:hover{background:var(--acc)}
+.app{border:2px dashed var(--acc);padding:14px;margin-top:30px;background:#fbefe6}
+.app a{color:var(--acc);font-weight:700}
+@media print{body{background:#fff}.wrap>*:not(#out){display:none!important}#out{display:block!important;border:0;margin:0;padding:0}}
+.plan td,.plan th{padding:4px 8px;border-bottom:1px solid var(--line);font:15px "Courier New",monospace;text-align:left}.ok{color:#1f6b3a;font-weight:700}
+</style>
+</head>
+<body><main class="wrap">
+<p class="kick">Darmowe narzędzie · działa w przeglądarce · nic nie jest wysyłane ani zapisywane</p>
+<h1>Wprowadzasz się ze współlokatorem? <em>Zapiszcie czynsz i zasady, zanim pojawi się problem.</em></h1>
+<p>Większość sporów między współlokatorami dotyczy pieniędzy, a nie sprzątania: kto płaci jaką część czynszu, jak dzieli się prąd i internet, co się dzieje, gdy ktoś się wyprowadza. Ta jednostronicowa umowa to ustala. Kalkulator dzieli czynsz według metrażu pokoi, a umowa aktualizuje się w trakcie pisania. Wydrukuj dwa egzemplarze, obie strony podpisują, każda zatrzymuje jeden.</p>
+
+<section class="card">
+<strong>Podział czynszu według metrażu pokoi</strong>
+<div class="grid" style="margin-top:8px">
+<label>Czynsz miesięczny razem<input id="loyer" type="number" min="0" step="any" value="3000"></label>
+<label>Symbol waluty<input id="dev" value="zł" maxlength="4"></label>
+<label>Pokój 1 (m²)<input id="ch1" type="number" min="0" step="any" value="14"></label>
+<label>Pokój 2 (m²)<input id="ch2" type="number" min="0" step="any" value="10"></label>
+<label>Części wspólne (m²)<input id="com" type="number" min="0" step="any" value="40"></label>
+</div>
+<p id="split"></p>
+<button id="use">Wpisz udział współlokatora 2 do umowy</button>
+</section>
+
+<section class="card">
+<div class="grid">
+<label>Imię i nazwisko współlokatora 1<input id="nomA" placeholder="Anna Kowalska"></label>
+<label>Imię i nazwisko współlokatora 2<input id="nomB" placeholder="Julia Wójcik"></label>
+<label>Data umowy<input id="dateSignature" type="date"></label>
+<label>Miejsce podpisania (opcjonalnie)<input id="lieu" placeholder="Poznań"></label>
+<label>Adres mieszkania<input id="objet" placeholder="ul. Słowackiego 8/4, 60-823 Poznań"></label>
+<label>Udział współlokatora 2 w czynszu<input id="prix"></label>
+</div>
+<label style="margin-top:10px">Podział opłat<textarea id="charges" placeholder="prąd, gaz i internet po 50 %, płatne współlokatorowi 1 do 5. dnia każdego miesiąca"></textarea></label>
+<label style="margin-top:10px">Zasady domowe (opcjonalnie: sprzątanie, goście, cisza nocna)<textarea id="regles" placeholder="kuchnia sprzątnięta tego samego wieczoru, goście na noc najwyżej 2 noce w tygodniu, cisza od 22:00 w dni robocze"></textarea></label>
+<p style="margin-top:12px"><button id="print">Drukuj / zapisz jako PDF</button><button id="copy">Kopiuj tekst</button> <span id="msg"></span></p>
+</section>
+
+<article class="doc" id="out"></article>
+
+<h2>Wzór</h2>
+<p>Każdy współlokator płaci czynsz x (własny pokój + połowa części wspólnych) / (pokój 1 + pokój 2 + części wspólne). Przy czynszu 3 000 zł, pokojach 14 i 10 m² oraz częściach wspólnych 40 m² współlokator 1 płaci 1 593,75 zł, a współlokator 2 płaci 1 406,25 zł. Własną łazienkę albo balkon można doliczyć do metrażu pokoju osoby, która z nich korzysta.</p>
+<h2>To nie jest umowa najmu z właścicielem</h2>
+<p>Umowa najmu z właścicielem nadal decyduje o tym, kto i ile jest mu winien. Jeśli najemcą jest tylko jedno z was, a drugie się dokwaterowuje, pamiętaj, że podnajem albo oddanie lokalu do bezpłatnego używania wymaga zgody wynajmującego (art. 688² Kodeksu cywilnego): poproś o nią na piśmie. Ta umowa reguluje wyłącznie to, co jesteście winni sobie nawzajem.</p>
+<h2>Gdy ktoś się wyprowadza</h2>
+<p>Najczęstszy spór to ostatni miesiąc. Wpiszcie w zasadach domowych okres wypowiedzenia (na przykład 30 dni) i to, kto płaci czynsz, dopóki nie znajdzie się nowa osoba. Kaucję wpłaconą właścicielowi rozliczcie w tej samej proporcji co czynsz.</p>
+
+<div class="app">
+<strong>Przeprowadzka w ten weekend?</strong> Aplikacja na Androida <a href="https://play.google.com/store/apps/details?id=com.play3rs.contractmaker&amp;hl=pl&amp;referrer=utm_source%3Dgithubpages%26utm_medium%3Dtool%26utm_campaign%3Droommate-agreement-pl">Contract Maker 2027</a> zawiera tę samą umowę między współlokatorami z tymi samymi klauzulami po polsku i 7 innych wzorów (kupno-sprzedaż, pożyczka, usługi, freelance, poufność, opieka nad dzieckiem lub zwierzęciem, wynajem rzeczy). Obie strony podpisują palcem na ekranie, a PDF się udostępnia. Bez konta, dane zostają w telefonie. Z reklamami, pojedynczy eksport albo Pro do PDF bez limitu.
+</div>
+<p class="note">Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.</p>
+<p class="note">Inne języki: <a href="../" hreflang="en">English</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../es/" hreflang="es">Español</a> · <a href="../fr/" hreflang="fr">Français</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../id/" hreflang="id">Bahasa Indonesia</a></p>
+</main>
+<script>
+const D={"C": [["Mieszkanie", "{nomA} i {nomB} wspólnie zajmują mieszkanie pod adresem: {objet}."], ["Czynsz", "{nomB} płaci co miesiąc część czynszu w wysokości {prix}."], ["Rachunki", "Rachunki są dzielone w następujący sposób: {charges}."], ["Zasady wspólnego mieszkania", "Współlokatorzy zobowiązują się przestrzegać następujących zasad: {regles}.", "regles"], ["Umowa najmu", "Niniejsza umowa wiąże wyłącznie współlokatorów i nie zastępuje umowy najmu zawartej z wynajmującym."], ["Całość umowy", "Niniejszy dokument stanowi całość porozumienia między {nomA} a {nomB} w jego przedmiocie. Wszelkie zmiany wymagają formy pisemnej i podpisu obu stron."], ["Podpisy", "Podpisano dnia {dateSignature}{lieuTexte}, w dwóch egzemplarzach, po jednym dla każdej ze stron."]], "titre": "Umowa współlokatorska", "A": "Współlokator 1", "Bn": "Współlokator 2", "entre": "Pomiędzy", "et": "a", "em": "w miejscowości", "ment": "Wzór wyłącznie informacyjny. Nie stanowi porady prawnej. Przepisy różnią się w zależności od kraju: w przypadku ważnych umów skonsultuj się z wykwalifikowanym specjalistą.", "miss": {"nomA": "współlokator 1", "nomB": "współlokator 2", "objet": "adres", "prix": "udział w czynszu", "charges": "opłaty", "dateSignature": "data"}, "loc": "pl-PL", "need": "Najpierw wypełnij pola obowiązkowe.", "ok": "Skopiowano.", "sp": {"ask": "Wpisz czynsz i metraże.", "p1": "Współlokator 1 płaci", "p2": "Współlokator 2 płaci", "half": "Przy podziale po równo"}, "after": true};
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("dateSignature").valueAsDate=new Date();
+const fd=v=>v?new Date(v+"T12:00:00").toLocaleDateString(D.loc,{year:"numeric",month:"long",day:"numeric"}):"";
+const num=n=>Number(n).toLocaleString(D.loc,{minimumFractionDigits:Number.isInteger(+n)?0:2,maximumFractionDigits:2});
+const money=(n,d)=>D.after?num(n)+" "+d:d+" "+num(n);
+const S=D.sp;let share2="";
+function split(){const R=+$("loyer").value,a=+$("ch1").value,b=+$("ch2").value,c=+$("com").value,d=$("dev").value.trim(),T=a+b+c;
+ if(!(R>0&&T>0)){$("split").textContent=S.ask;share2="";return}
+ const p1=Math.round(R*(a+c/2)/T*100)/100,p2=Math.round((R-p1)*100)/100;share2=money(p2,d);const q1=+(p1/R*100).toFixed(1);
+ $("split").innerHTML=`${S.p1} <strong>${money(p1,d)}</strong> (${q1.toLocaleString(D.loc)} %), ${S.p2} <strong>${money(p2,d)}</strong> (${(+(100-q1).toFixed(1)).toLocaleString(D.loc)} %). ${S.half} ${money(R/2,d)}.`}
+function vals(){const v={};["nomA","nomB","lieu","objet","prix","charges","regles"].forEach(k=>v[k]=$(k).value.trim());v.dateSignature=fd($("dateSignature").value);v.lieuTexte=v.lieu?" "+D.em+" "+v.lieu:"";return v}
+function fill(t,v){return t.replace(/\{(\w+)\}/g,(m,k)=>k==="lieuTexte"?esc(v[k]||""):v[k]?esc(v[k]):'<span class="miss">['+(D.miss[k]||k)+']</span>')}
+function render(){split();const V=vals();let h="<h3>"+esc(D.titre)+'</h3><p class="between">'+esc(D.entre)+" "+fill("{nomA}",V)+" ("+esc(D.A)+") "+esc(D.et)+" "+fill("{nomB}",V)+" ("+esc(D.Bn)+")</p>";
+ D.C.forEach(c=>{if(c[2]&&!V[c[2]])return;h+="<h4>"+esc(c[0])+"</h4><p>"+fill(c[1],V)+"</p>"});
+ h+='<div class="sig"><div>'+esc(D.A)+": "+esc(V.nomA)+'</div><div>'+esc(D.Bn)+": "+esc(V.nomB)+'</div></div><p class="note">'+esc(D.ment)+"</p>";
+ $("out").innerHTML=h}
+document.addEventListener("input",render);render();
+$("use").onclick=()=>{if(share2){$("prix").value=share2;render()}};
+$("print").onclick=()=>window.print();
+$("copy").onclick=()=>{if(["nomA","nomB","objet","prix","charges"].some(k=>!$(k).value.trim())){$("msg").textContent=D.need;return}navigator.clipboard.writeText($("out").innerText).then(()=>$("msg").textContent=D.ok)};
+</script>
+</body>
+</html>
